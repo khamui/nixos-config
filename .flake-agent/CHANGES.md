@@ -2,6 +2,20 @@
 
 Written by flake-agent, newest first.
 
+## 2026-11-29 — agent/update-2026-11-29 (green)
+
+inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 1 config change.
+
+- ✓ `ccs-missing-projects-dir-2026-11` ccs: tolerate a missing Claude projects directory
+- ⚠ upstream `upstream-file-changed-etc-dbus-1-2026-11` file-changed etc/dbus-1
+- ⚠ upstream `upstream-file-changed-etc-lsb-release-2026-11` file-changed etc/lsb-release
+- ⚠ upstream `upstream-file-changed-etc-os-release-2026-11` file-changed etc/os-release
+- ⚠ upstream `upstream-file-changed-etc-systemd-system-2026-11` file-changed etc/systemd/system
+- ⚠ upstream `upstream-file-changed-etc-systemd-user-2026-11` file-changed etc/systemd/user
+- ⚠ upstream `upstream-file-changed-etc-udev-rules.d-2026-11` file-changed etc/udev/rules.d
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-domain-modeling-2026-11` file-changed home:khamui/.claude/skills/domain-modeling
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-to-tickets-2026-11` file-changed home:khamui/.claude/skills/to-tickets
+
 ## 2026-11-22 — agent/update-2026-11-22-2 (green)
 
 inputs: alacritty-theme, home-manager, nixpkgs, nvf, 3 config changes.

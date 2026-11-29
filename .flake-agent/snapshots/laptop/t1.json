@@ -102,15 +102,15 @@
     },
     "etc/fwupd/fwupd.conf.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/fwupd/fwupd.conf.gid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/fwupd/fwupd.conf.gid"
     },
     "etc/fwupd/fwupd.conf.mode": {
       "hash": "44fcc4d74c02f8b43859225eda608a8bce8392e88d6e471c0e0eacd8400f48ab",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/fwupd/fwupd.conf.mode"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/fwupd/fwupd.conf.mode"
     },
     "etc/fwupd/fwupd.conf.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/fwupd/fwupd.conf.uid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/fwupd/fwupd.conf.uid"
     },
     "etc/fwupd/remotes.d/lvfs-embargo.conf": {
       "hash": "1389f32598cebdf9aa69b7d59e26ca5c099a2ce1a4a8bb9c8886f0b878d28f58",
@@ -194,15 +194,15 @@
     },
     "etc/localtime.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/localtime.gid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/localtime.gid"
     },
     "etc/localtime.mode": {
       "hash": "04a3b646e1e2964422971fbe75e9d84fe807587a89bfae73329537143934ddfa",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/localtime.mode"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/localtime.mode"
     },
     "etc/localtime.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/localtime.uid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/localtime.uid"
     },
     "etc/login.defs": {
       "hash": "a3ddd17ddce7a279ff860b68f6c0ef3c64860f089158b100cc5733dd375d2008",
@@ -214,15 +214,15 @@
     },
     "etc/logrotate.conf.gid": {
       "hash": "53175bcc0524f37b47062fafdda28e3f8eb91d519ca0a184ca71bbebe72f969a",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/logrotate.conf.gid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/logrotate.conf.gid"
     },
     "etc/logrotate.conf.mode": {
       "hash": "75d9e806bb13d2abd85e22c8ec1667f7f094fafb614b349458643da2cdb79b34",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/logrotate.conf.mode"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/logrotate.conf.mode"
     },
     "etc/logrotate.conf.uid": {
       "hash": "53175bcc0524f37b47062fafdda28e3f8eb91d519ca0a184ca71bbebe72f969a",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/logrotate.conf.uid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/logrotate.conf.uid"
     },
     "etc/lsb-release": {
       "hash": "e521e5f1ddc2b7198bd56b265a842cb03fed7198c7b910761f0105e5e269e5b5",
@@ -266,15 +266,15 @@
     },
     "etc/mtab.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/mtab.gid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/mtab.gid"
     },
     "etc/mtab.mode": {
       "hash": "04a3b646e1e2964422971fbe75e9d84fe807587a89bfae73329537143934ddfa",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/mtab.mode"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/mtab.mode"
     },
     "etc/mtab.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/mtab.uid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/mtab.uid"
     },
     "etc/nanorc": {
       "hash": "7675439269689503b3fc8166aa9d68a5558130056a2f252269463cf23cbd20b2",
@@ -506,15 +506,15 @@
     },
     "etc/sudoers.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/sudoers.gid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/sudoers.gid"
     },
     "etc/sudoers.mode": {
       "hash": "e161a1ebe7a3b98a2b4f0fcd8508997711336068a4b179c5f288943b5ab30a97",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/sudoers.mode"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/sudoers.mode"
     },
     "etc/sudoers.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/b0nc2gg769ic2m3fnjid7yds7g8wjl1g-etc/etc/sudoers.uid"
+      "path": "/nix/store/ch6q32vf7bpk8l93jz1q5x2y1nidrmxm-etc/etc/sudoers.uid"
     },
     "etc/sysctl.d/50-coredump.conf": {
       "hash": "0e870a9367cdf90fe1b00e0d93ae12b18ac2cc1f527c089c146fec66345a4eab",
@@ -558,7 +558,7 @@
     },
     "etc/systemd/system": {
       "hash": "bc8bacfb2ad50b11ec4b9d0f306b33ae321b80820759c40aa58229d55bb743a1",
-      "path": "/nix/store/93drmvgx6l06bhqmwp8fibq7ks0sa4fg-system-units"
+      "path": "/nix/store/aarpa8qhzvsw0a2jk7423ddjspijrpd7-system-units"
     },
     "etc/systemd/system-environment-generators/env-generator": {
       "hash": "35aba28a637e2c0936d751594ca77a1dcfe2c165d0b06bf277ed6ccfc8320205",
@@ -858,7 +858,7 @@
     },
     "home:khamui/.config/fontconfig/conf.d/10-hm-fonts.conf": {
       "hash": "e55eac5b39861dedb552f70dedd224447d35ced3a34aa34a24862ecd765b2670",
-      "path": "/nix/store/yd56m27ngrv03r8y71nvshlp9hi0kjwj-hm_hmfontconfigfonts.xml"
+      "path": "/nix/store/b7ax6yxxp78mxiw45j9wqf7jdy859n9q-hm_hmfontconfigfonts.xml"
     },
     "home:khamui/.config/fontconfig/conf.d/52-hm-default-fonts.conf": {
       "hash": "a5ab2d02531cddb25b1a6734d49aa412cad789955772c2f3300aca55023e5cae",
@@ -890,7 +890,7 @@
     },
     "home:khamui/.config/tmux/tmux.conf": {
       "hash": "89547fbc096fef0e88344378aab6edfb23a5b4b08706be3462fab3c71876afd8",
-      "path": "/nix/store/vqc6slqs87m8xd5yyfrmjyn7ww5llaiz-hm_tmuxtmux.conf"
+      "path": "/nix/store/9nyzbmxad9pghbh763hbl1bs9zdjvvn6-hm_tmuxtmux.conf"
     },
     "home:khamui/.local/share/gh/extensions": {
       "hash": "00b680acedb2da8b9f13f7b2f8534ef14f58a5ac3f27e39d71c0089bafa3e37e",

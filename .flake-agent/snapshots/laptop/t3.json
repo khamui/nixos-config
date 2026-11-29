@@ -870,9 +870,7 @@
         "z",
         "zi"
       ],
-      "stderr": [
-        "find: ‘~/.claude/projects’: No such file or directory"
-      ]
+      "stderr": []
     }
   },
   "tier": "T3"

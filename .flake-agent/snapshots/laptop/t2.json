@@ -29,9 +29,7 @@
     },
     "zsh": {
       "errors": [],
-      "warnings": [
-        "find: ‘~/.claude/projects’: No such file or directory"
-      ]
+      "warnings": []
     }
   },
   "starts": {

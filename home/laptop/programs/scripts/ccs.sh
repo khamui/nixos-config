@@ -3,6 +3,7 @@
 #   ccs --list [n]   print the n most recent sessions
 #   ccs --daily      like --list 3, but only on the first call of the day
 projects="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/projects"
+projects="${projects/#\~/$HOME}" # a literal leading ~ in CLAUDE_CONFIG_DIR
 limit="${CCS_LIMIT:-50}"
 
 age() {
@@ -30,6 +31,7 @@ meta() {
 
 # "id<TAB>cwd<TAB>display line", sessions whose directory still exists
 list() {
+  [ -d "$projects" ] || return 0 # no sessions yet
   find "$projects" -mindepth 2 -maxdepth 2 -name '*.jsonl' -printf '%T@\t%p\n' |
     sort -rn | sed -n "1,${1}p" |
     while IFS=$'\t' read -r mtime file; do

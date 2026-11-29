@@ -13,7 +13,7 @@
         "Shift+PageUp [~Alt]": "ScrollPageUp"
       },
       "config": "~/.config/alacritty/alacritty.toml",
-      "configHash": "1edefa2730e4bb6b69966ad425b39eb19c694d5ab9db08617a288dc340658582",
+      "configHash": "26e7444c5e71d3b480d5e8eab968b54a43012e9033512850f5e883dac1b054ce",
       "errors": [],
       "warnings": []
     },
@@ -611,6 +611,7 @@
         "prefix M-p": "previous-window -a",
         "prefix PPage": "copy-mode -u",
         "prefix Right": "-r select-pane -R",
+        "prefix S": "display-popup -E -h \"80%\" -w \"90%\" /nix/store/ccs/bin/ccs",
         "prefix S-Down": "-r refresh-client -D 10",
         "prefix S-Left": "-r refresh-client -L 10",
         "prefix S-Right": "-r refresh-client -R 10",
@@ -639,7 +640,7 @@
         "prefix o": "select-pane -t :.+",
         "prefix p": "previous-window",
         "prefix q": "display-panes",
-        "prefix r": "source-file ~/.tmux.conf",
+        "prefix r": "source-file ~/.config/tmux/tmux.conf \\; display-message \"config reloaded\"",
         "prefix s": "choose-tree -Zs",
         "prefix t": "clock-mode",
         "prefix w": "choose-tree -Zw",
@@ -712,6 +713,7 @@
         "which-command": "whence"
       },
       "bindings": {
+        "\"?\"": "self-atuin-ai-question-mark",
         "\"^?\"": "backward-delete-char",
         "\"^@\"": "set-mark-command",
         "\"^A\"": "beginning-of-line",
@@ -730,7 +732,7 @@
         "\"^O\"": "accept-line-and-down-history",
         "\"^P\"": "up-line-or-history",
         "\"^Q\"": "push-line",
-        "\"^R\"": "history-incremental-search-backward",
+        "\"^R\"": "atuin-search",
         "\"^S\"": "history-incremental-search-forward",
         "\"^T\"": "transpose-chars",
         "\"^U\"": "kill-whole-line",
@@ -842,7 +844,8 @@
         "\"^[|\"": "vi-goto-column",
         "\"^[~\"": "_bash_complete-word",
         "\"^_\"": "undo",
-        "-R \" \"-\"~\"": "self-insert",
+        "-R \" \"-\">\"": "self-insert",
+        "-R \"@\"-\"~\"": "self-insert",
         "-R \"\\M-^@\"-\"\\M-^?\"": "self-insert"
       },
       "completion": {
@@ -851,6 +854,8 @@
       },
       "functions": [
         "add-zsh-hook",
+        "command_not_found_handle",
+        "command_not_found_handler",
         "compaudit",
         "compdef",
         "compdump",
@@ -859,12 +864,15 @@
         "lg",
         "prompt_starship_precmd",
         "prompt_starship_preexec",
+        "self-atuin-ai-question-mark",
         "starship_zle-keymap-select",
         "starship_zle-keymap-select-wrapped",
         "z",
         "zi"
       ],
-      "stderr": []
+      "stderr": [
+        "find: ‘~/.claude/projects’: No such file or directory"
+      ]
     }
   },
   "tier": "T3"

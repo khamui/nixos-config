@@ -16,7 +16,6 @@
       "errors": [],
       "warnings": [
         "github.com: Pseudo-terminal will not be allocated because stdin is not a terminal.",
-        "vps: Pseudo-terminal will not be allocated because stdin is not a terminal.",
         "probe: Pseudo-terminal will not be allocated because stdin is not a terminal."
       ]
     },
@@ -30,15 +29,41 @@
     },
     "zsh": {
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "find: ‘~/.claude/projects’: No such file or directory"
+      ]
     }
   },
   "starts": {
+    "atuin": {
+      "code": 0,
+      "stderr": []
+    },
     "bash": {
       "unchecked": "no obvious binary"
     },
+    "bat": {
+      "code": 0,
+      "stderr": []
+    },
     "dconf": {
       "unchecked": "no obvious binary"
+    },
+    "delta": {
+      "code": 0,
+      "stderr": []
+    },
+    "direnv": {
+      "code": 0,
+      "stderr": []
+    },
+    "eza": {
+      "code": 0,
+      "stderr": []
+    },
+    "fd": {
+      "code": 0,
+      "stderr": []
     },
     "firefox": {
       "code": 0,
@@ -47,8 +72,20 @@
     "fuse": {
       "unchecked": "no obvious binary"
     },
+    "gh": {
+      "code": 0,
+      "stderr": []
+    },
+    "gh-dash": {
+      "code": 0,
+      "stderr": []
+    },
     "info": {
       "unchecked": "no obvious binary"
+    },
+    "jq": {
+      "code": 0,
+      "stderr": []
     },
     "lazygit": {
       "code": 0,
@@ -68,6 +105,14 @@
     },
     "neovim-flake": {
       "unchecked": "no obvious binary"
+    },
+    "nh": {
+      "code": 0,
+      "stderr": []
+    },
+    "nix-index": {
+      "code": 0,
+      "stderr": []
     },
     "rofi": {
       "code": 1,

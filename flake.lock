@@ -75,11 +75,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1795448492,
-        "narHash": "sha256-Dq5fPpTQFWhMFGTBvzEp+KMIs//PD+zZPhghBZewQXM=",
+        "lastModified": 1796106739,
+        "narHash": "sha256-2w0PculzA2xa2wPl0DwVws13X/04YhAr62U7ARjppvA=",
         "owner": "khamui",
         "repo": "flake-updater",
-        "rev": "0ef38cee740e77e3265502c9816d241f7f5133fc",
+        "rev": "65ecfe6e303104d8323e842a866a5bf05a05f2c5",
         "type": "github"
       },
       "original": {

@@ -2,6 +2,25 @@
 
 Written by flake-agent, newest first.
 
+## 2026-12-06 — agent/update-2026-12-06 (green)
+
+inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 0 config changes.
+
+- ⚠ upstream `upstream-file-changed-etc-systemd-system-2026-12` file-changed etc/systemd/system
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-ask-matt-2026-12` file-changed home:khamui/.claude/skills/ask-matt
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-code-review-2026-12` file-changed home:khamui/.claude/skills/code-review
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-domain-modeling-2026-12` file-changed home:khamui/.claude/skills/domain-modeling
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-grilling-2026-12` file-changed home:khamui/.claude/skills/grilling
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-handoff-2026-12` file-changed home:khamui/.claude/skills/handoff
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-implement-2026-12` file-changed home:khamui/.claude/skills/implement
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-implement-spec-2026-12` file-changed home:khamui/.claude/skills/implement-spec
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-improve-codebase-arc-2026-12` file-changed home:khamui/.claude/skills/improve-codebase-architecture
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-prototype-2026-12` file-changed home:khamui/.claude/skills/prototype
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-retro-2026-12` file-changed home:khamui/.claude/skills/retro
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-setup-matt-pocock-sk-2026-12` file-changed home:khamui/.claude/skills/setup-matt-pocock-skills
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-wayfinder-2026-12` file-changed home:khamui/.claude/skills/wayfinder
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-wizard-2026-12` file-changed home:khamui/.claude/skills/wizard
+
 ## 2026-11-29 — agent/update-2026-11-29 (green)
 
 inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 1 config change.

@@ -607,7 +607,7 @@
       "nfc": "tlp-1.10.2",
       "nfnl_osf": "iptables-1.8.13",
       "nfsynproxy": "iptables-1.8.13",
-      "nh": "nh-4.5.0",
+      "nh": "nh-4.5.2",
       "nhlt-dmic-info": "alsa-utils-1.2.16",
       "nice": "coreutils-full-9.12",
       "nix": "nix-2.35.6",
@@ -952,7 +952,7 @@
       "tar": "gnutar-1.35",
       "taskset": "util-linux-2.42.4-bin",
       "tc": "iproute2-7.3.0",
-      "teams-for-linux": "teams-for-linux-2.32.1",
+      "teams-for-linux": "teams-for-linux-2.33.1",
       "tee": "coreutils-full-9.12",
       "test": "coreutils-full-9.12",
       "test-runner": "bluez-5.87",
@@ -1176,12 +1176,12 @@
       "apropos": "man-db-2.13.1",
       "atuin": "atuin-18.24.8",
       "atuin-server": "atuin-18.24.8",
-      "bat": "bat-0.26.1",
+      "bat": "bat-0.27.0",
       "btop": "btop-1.4.8",
       "catman": "man-db-2.13.1",
       "ccs": "ccs",
       "comma": "comma-with-db-2.4.2",
-      "delta": "delta-0.22.0",
+      "delta": "delta-0.23.0",
       "direnv": "direnv-2.38.2",
       "exa": "eza-0.23.5",
       "eza": "eza-0.23.5",
@@ -1268,7 +1268,7 @@
       "5.3p20-man"
     ],
     "bat": [
-      "0.26.1"
+      "0.27.0"
     ],
     "bcache-tools": [
       "1.1"
@@ -1334,7 +1334,7 @@
       "51.0-man"
     ],
     "delta": [
-      "0.22.0"
+      "0.23.0"
     ],
     "desktop-file-utils": [
       "0.28"
@@ -1571,7 +1571,7 @@
       "1.58.1-man"
     ],
     "nh": [
-      "4.5.0"
+      "4.5.2"
     ],
     "nix": [
       "2.35.6",
@@ -1734,7 +1734,7 @@
       "0.8.90"
     ],
     "teams-for-linux": [
-      "2.32.1"
+      "2.33.1"
     ],
     "texinfo-interactive": [
       "7.3"

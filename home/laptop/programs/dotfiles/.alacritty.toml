@@ -127,8 +127,11 @@ args = ["new-session", "-A", "-s", "main"]
 program = "/etc/profiles/per-user/khamui/bin/tmux"
 
 [window]
-position = { x = 35, y = 30 }
-dimensions = { columns = 88, lines = 56 }
+# ~70% of the 1920x1173 work area (1920x1200 minus the 27px top panel), centered.
+# Cell is 9x19 px (FiraCode 11pt @ 96 DPI); xfwm4 frame adds 10px width, 34px height.
+# Outer: 146*9+16+10 = 1340 x 40*19+16+34 = 810 -> x = (1920-1340)/2, y = 27+(1173-810)/2
+position = { x = 290, y = 208 }
+dimensions = { columns = 146, lines = 40 }
 decorations = "full"
 title = "Alacritty (zsh)"
 padding = { x = 8, y = 8 }

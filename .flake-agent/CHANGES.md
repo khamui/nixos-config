@@ -2,6 +2,38 @@
 
 Written by flake-agent, newest first.
 
+## 2026-12-13 — agent/update-2026-12-13 (green)
+
+inputs: home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 0 config changes.
+
+- ⚠ upstream `upstream-zsh-binding-removed-r-2026-12` zsh-binding-removed -R " "-">": self-insert
+- ⚠ upstream `upstream-zsh-binding-removed-2026-12` zsh-binding-removed "?": self-atuin-ai-question-mark
+- ⚠ upstream `upstream-zsh-binding-removed-r-2026-12-2` zsh-binding-removed -R "@"-"~": self-insert
+- ⚠ upstream `upstream-file-changed-etc-systemd-system-2026-12` file-changed etc/systemd/system
+- ⚠ upstream `upstream-file-changed-etc-systemd-user-2026-12` file-changed etc/systemd/user
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-ask-matt-2026-12` file-changed home:khamui/.claude/skills/ask-matt
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-grilling-2026-12` file-changed home:khamui/.claude/skills/grilling
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-setup-matt-pocock-sk-2026-12` file-changed home:khamui/.claude/skills/setup-matt-pocock-skills
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-tdd-2026-12` file-changed home:khamui/.claude/skills/tdd
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-teach-2026-12` file-changed home:khamui/.claude/skills/teach
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-wayfinder-2026-12` file-changed home:khamui/.claude/skills/wayfinder
+
+Versions:
+
+- atuin 18.24.8 → 18.26.0
+- claude-code 2.1.332 → 2.1.337
+- firefox 161.0 → 162.0
+- gh 2.106.0 → 2.106.1
+- gh-dash 4.26.3 → 4.27.0
+- google-chrome 158.0.8127.88 → 159.0.8154.58
+- opencode 2.4.1 → 2.5.0
+- rofi-unwrapped 2.1.1 → 2.1.2
+- thunderbird 161.0 → 162.0
+- wireplumber 0.5.19, 0.5.19-doc → 0.5.20, 0.5.20-doc
+- xdg-desktop-portal-xapp 1.1.3 → 1.2.3
+- xfce4-screenshooter 1.11.3 → 1.11.4
+- zoxide 0.10.0 → 0.11.0
+
 ## 2026-12-06 — agent/update-2026-12-06 (green)
 
 inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 0 config changes.

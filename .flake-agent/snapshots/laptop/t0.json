@@ -140,7 +140,7 @@
       "chvt": "kbd-2.9.0",
       "ciptool": "bluez-5.87",
       "cksum": "coreutils-full-9.12",
-      "claude": "claude-code-2.1.332",
+      "claude": "claude-code-2.1.337",
       "clear": "ncurses-6.6",
       "clockdiff": "iputils-20250605",
       "clrunimap": "kbd-2.9.0",
@@ -268,7 +268,7 @@
       "find": "findutils-4.11.0",
       "findfs": "util-linux-2.42.4-bin",
       "findmnt": "util-linux-2.42.4-bin",
-      "firefox": "firefox-161.0",
+      "firefox": "firefox-162.0",
       "flake-agent": "flake-agent-0.1.0",
       "flock": "util-linux-2.42.4-bin",
       "fmt": "coreutils-full-9.12",
@@ -310,7 +310,7 @@
       "getpcaps": "libcap-2.78",
       "getsubids": "shadow-4.20.3",
       "getunimap": "kbd-2.9.0",
-      "gh": "gh-2.106.0",
+      "gh": "gh-2.106.1",
       "gi-compile-repository": "glib-2.90.1-bin",
       "gi-decompile-typelib": "glib-2.90.1-bin",
       "gi-inspect-typelib": "glib-2.90.1-bin",
@@ -331,8 +331,8 @@
       "gnome-keyring": "gnome-keyring-50.0",
       "gnome-keyring-3": "gnome-keyring-50.0",
       "gnome-keyring-daemon": "gnome-keyring-50.0",
-      "google-chrome": "google-chrome-158.0.8127.88",
-      "google-chrome-stable": "google-chrome-158.0.8127.88",
+      "google-chrome": "google-chrome-159.0.8154.58",
+      "google-chrome-stable": "google-chrome-159.0.8154.58",
       "gpasswd": "shadow-4.20.3",
       "grep": "gnugrep-3.12",
       "groupadd": "shadow-4.20.3",
@@ -666,7 +666,7 @@
       "od": "coreutils-full-9.12",
       "oobtest": "bluez-5.87",
       "oomctl": "systemd-262.2",
-      "opencode": "opencode-2.4.1",
+      "opencode": "opencode-2.5.0",
       "openvt": "kbd-2.9.0",
       "outpsfheader": "kbd-2.9.0",
       "pam_timestamp_check": "linux-pam-1.7.2",
@@ -1061,12 +1061,12 @@
       "whoami": "coreutils-full-9.12",
       "wifi": "tlp-1.10.2",
       "wipefs": "util-linux-2.42.4-bin",
-      "wireplumber": "wireplumber-0.5.19",
+      "wireplumber": "wireplumber-0.5.20",
       "wpa_cli": "wpa_supplicant-2.12",
       "wpa_passphrase": "wpa_supplicant-2.12",
       "wpa_supplicant": "wpa_supplicant-2.12",
-      "wpctl": "wireplumber-0.5.19",
-      "wpexec": "wireplumber-0.5.19",
+      "wpctl": "wireplumber-0.5.20",
+      "wpexec": "wireplumber-0.5.20",
       "write": "util-linux-2.42.4-bin",
       "wwan": "tlp-1.10.2",
       "x86_64": "util-linux-2.42.4-bin",
@@ -1105,7 +1105,7 @@
       "xfce4-screensaver": "xfce4-screensaver-4.20.2",
       "xfce4-screensaver-command": "xfce4-screensaver-4.20.2",
       "xfce4-screensaver-preferences": "xfce4-screensaver-4.20.2",
-      "xfce4-screenshooter": "xfce4-screenshooter-1.11.3",
+      "xfce4-screenshooter": "xfce4-screenshooter-1.11.4",
       "xfce4-session": "xfce4-session-4.20.4",
       "xfce4-session-logout": "xfce4-session-4.20.4",
       "xfce4-session-settings": "xfce4-session-4.20.4",
@@ -1174,8 +1174,8 @@
       "accessdb": "man-db-2.13.1",
       "alacritty": "alacritty-0.17.0",
       "apropos": "man-db-2.13.1",
-      "atuin": "atuin-18.24.8",
-      "atuin-server": "atuin-18.24.8",
+      "atuin": "atuin-18.26.0",
+      "atuin-server": "atuin-18.26.0",
       "bat": "bat-0.27.0",
       "btop": "btop-1.4.8",
       "catman": "man-db-2.13.1",
@@ -1189,8 +1189,8 @@
       "fzf": "fzf-0.75.0",
       "fzf-share": "fzf-0.75.0",
       "fzf-tmux": "fzf-0.75.0",
-      "gh": "gh-2.106.0",
-      "gh-dash": "gh-dash-4.26.3",
+      "gh": "gh-2.106.1",
+      "gh-dash": "gh-dash-4.27.0",
       "git": "git-2.56.1",
       "git-credential-netrc": "git-2.56.1",
       "git-cvsserver": "git-2.56.1",
@@ -1212,22 +1212,22 @@
       "nix-locate": "nix-index-with-full-db-0.1.11",
       "nvf-print-config": "nvf-print-config",
       "nvf-print-config-path": "nvf-print-config-path",
-      "nvim": "mnw-0.12.6",
+      "nvim": "mnw-0.12.7",
       "rg": "ripgrep-16.0.0",
-      "rofi": "rofi-unwrapped-2.1.1",
-      "rofi-sensible-terminal": "rofi-unwrapped-2.1.1",
-      "rofi-theme-selector": "rofi-unwrapped-2.1.1",
+      "rofi": "rofi-unwrapped-2.1.2",
+      "rofi-sensible-terminal": "rofi-unwrapped-2.1.2",
+      "rofi-theme-selector": "rofi-unwrapped-2.1.2",
       "scalar": "git-2.56.1",
       "starship": "starship-1.27.0",
-      "thunderbird": "thunderbird-161.0",
+      "thunderbird": "thunderbird-162.0",
       "tip": "tip",
       "tmux": "tmux-3.8",
       "update-mime-database": "shared-mime-info-2.5.1",
-      "vi": "mnw-0.12.6",
-      "vim": "mnw-0.12.6",
+      "vi": "mnw-0.12.7",
+      "vim": "mnw-0.12.7",
       "whatis": "man-db-2.13.1",
       "which": "which-2.25",
-      "zoxide": "zoxide-0.10.0",
+      "zoxide": "zoxide-0.11.0",
       "zsh": "zsh-5.9.2"
     }
   },
@@ -1259,7 +1259,7 @@
       "2.6.0-man"
     ],
     "atuin": [
-      "18.24.8"
+      "18.26.0"
     ],
     "bash-interactive": [
       "5.3p20",
@@ -1294,7 +1294,7 @@
       ""
     ],
     "claude-code": [
-      "2.1.332"
+      "2.1.337"
     ],
     "colord": [
       "1.4.8",
@@ -1371,7 +1371,7 @@
       "4.11.0-info"
     ],
     "firefox": [
-      "161.0"
+      "162.0"
     ],
     "flake-agent": [
       "0.1.0"
@@ -1406,10 +1406,10 @@
       "2.44-57"
     ],
     "gh": [
-      "2.106.0"
+      "2.106.1"
     ],
     "gh-dash": [
-      "4.26.3"
+      "4.27.0"
     ],
     "gimp": [
       "3.2.8",
@@ -1446,7 +1446,7 @@
       "1.35-info"
     ],
     "google-chrome": [
-      "158.0.8127.88"
+      "159.0.8154.58"
     ],
     "gtk+3": [
       "3.24.52"
@@ -1633,7 +1633,7 @@
       "0.4.6"
     ],
     "opencode": [
-      "2.4.1"
+      "2.5.0"
     ],
     "openresolv": [
       "3.17.4"
@@ -1686,7 +1686,7 @@
       "0.14.0"
     ],
     "rofi-unwrapped": [
-      "2.1.1"
+      "2.1.2"
     ],
     "rsync": [
       "3.5.2"
@@ -1743,7 +1743,7 @@
       "4.20.10"
     ],
     "thunderbird": [
-      "161.0"
+      "162.0"
     ],
     "time": [
       "1.10",
@@ -1783,8 +1783,8 @@
       "1.0.20260223-man"
     ],
     "wireplumber": [
-      "0.5.19",
-      "0.5.19-doc"
+      "0.5.20",
+      "0.5.20-doc"
     ],
     "wpa_supplicant": [
       "2.12"
@@ -1802,7 +1802,7 @@
       "1.15.3"
     ],
     "xdg-desktop-portal-xapp": [
-      "1.1.3"
+      "1.2.3"
     ],
     "xdg-user-dirs": [
       "0.20",
@@ -1842,7 +1842,7 @@
       "4.20.2"
     ],
     "xfce4-screenshooter": [
-      "1.11.3"
+      "1.11.4"
     ],
     "xfce4-session": [
       "4.20.4"
@@ -1904,7 +1904,7 @@
       "5.8.4-man"
     ],
     "zoxide": [
-      "0.10.0"
+      "0.11.0"
     ],
     "zsh": [
       "5.9.2",

@@ -32,7 +32,41 @@
 in {
   home.file = lib.listToAttrs (lib.concatMap skillsIn categories);
 
-  home.packages = [ccs];
+  # LangSmith tracing plugin (langsmith-tracing) runs on Node 20+
+  home.packages = [ccs pkgs.nodejs];
+
+  # ~/.claude/langsmith.json stays a real, writable file: these settings are
+  # merged over whatever is there, so a hand-added `api_key` survives.
+  home.activation.langsmithSettings = lib.hm.dag.entryAfter ["writeBoundary"] ''
+    f="$HOME/.claude/langsmith.json"
+    run mkdir -p "$HOME/.claude"
+    [ -s "$f" ] || echo "{}" > "$f"
+    tmp=$(mktemp)
+    ${pkgs.jq}/bin/jq '. + {
+      enabled: false,
+      agent_id: "claude-code-pro",
+      api_url: "https://eu.api.smith.langchain.com",
+      workspace_id: "9c7405c2-6c4b-4266-944d-51db8a644979"
+    }' "$f" > "$tmp" && run install -m 600 "$tmp" "$f"
+    rm -f "$tmp"
+  '';
+
+  # ~/.claude/settings.json stays writable for Claude Code; the security policy
+  # lives in managed settings (hosts/laptop/claude-code.nix). This only drops
+  # what undercuts it: the bypass-mode skip, a Bash rule that never matched,
+  # and the LangSmith plugin, which sends transcripts to a third party.
+  home.activation.claudeSettings = lib.hm.dag.entryAfter ["writeBoundary"] ''
+    f="$HOME/.claude/settings.json"
+    if [ -s "$f" ]; then
+      tmp=$(mktemp)
+      ${pkgs.jq}/bin/jq '
+        del(.skipDangerousModePermissionPrompt)
+        | if .permissions.deny then .permissions.deny -= ["Bash(**/.env)"] else . end
+        | if .enabledPlugins then .enabledPlugins["langsmith-tracing@langsmith-claude-code-plugins"] = false else . end
+      ' "$f" > "$tmp" && run install -m 600 "$tmp" "$f"
+      rm -f "$tmp"
+    fi
+  '';
 
   # prefix + S: session picker as a popup over the current tmux window
   programs.tmux.extraConfig = ''

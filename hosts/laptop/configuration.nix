@@ -5,6 +5,7 @@
   imports = [
     ../../modules/common-configuration.nix
     ./hardware-configuration.nix
+    ./claude-code.nix
   ];
 
   # Machine

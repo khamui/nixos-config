@@ -12,7 +12,8 @@ alias dt='cd ~/Desktop'
 
 # command aliases
 alias v='nvim'
-alias ls='ls -alrt -G'
+alias ls='eza -la --git-ignore'
+alias lsall='command ls -la'
 alias r='rm -rfv'
 alias s=git_status
 alias b='git branch'

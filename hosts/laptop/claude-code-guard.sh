@@ -1,7 +1,7 @@
 # claude-code-guard: PreToolUse hook for Bash. Reads the hook JSON on stdin and
 # blocks (exit 2) commands that would print secrets into Claude's context.
-# The sandbox already hides secret files from Bash; this also catches what it
-# cannot see, such as environment dumps and tokens printed by tools.
+# It is Bash's only guard for secrets: Claude Code's sandbox is off (see
+# claude-code.nix), and the Read deny rules only cover Claude's file tools.
 
 cmd=$(jq -r '.tool_input.command // empty')
 [ -n "$cmd" ] || exit 0
@@ -27,6 +27,7 @@ printf '%s' "$cmd_noenvtpl" | grep -qE "(^|[[:space:]/'\"=:])\.env(\.[[:alnum:]_
 has 'id_(rsa|ed25519|ecdsa|dsa)([^.[:alnum:]_]|$)' && block "SSH private key"
 has 'deploy_key_[[:alnum:]_-]+([^.[:alnum:]_-]|$)' && block "SSH deploy key"
 has '\.gnupg' && block "GnuPG keyring"
+has '\.local/share/keyrings' && block "login keyring"
 
 # environment dumps
 has "${s}printenv" && block "printenv dumps the environment"

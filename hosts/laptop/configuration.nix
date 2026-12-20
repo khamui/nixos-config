@@ -97,7 +97,7 @@
   };
 
   networking.hosts = {
-    "10.8.0.1" = ["portainer.helpa.ws" "me.helpa.ws" "proxyman.helpa.ws" "vault.helpa.ws" "stats.helpa.ws"];
+    "10.8.0.1" = ["me.subbus.eu" "npm.khamui.de" "umami.khamui.de" "portainer.khamui.de"];
   };
 
   # `nh os switch` rebuilds this flake and shows what changed (gc stays with nix.gc)

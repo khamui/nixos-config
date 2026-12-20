@@ -4,13 +4,16 @@
 # loosen it by editing ~/.claude/settings.json, and it wins over user settings.
 #
 # - deny rules: the Read/Grep/Glob tools never open these paths
-# - sandbox (bubblewrap): Bash commands cannot read them either, and reach
-#   only allowed hosts (others are prompted for or reviewed by auto mode)
-# - guard hook: blocks env dumps and token-printing commands
+# - no sandbox: Claude Code's bubblewrap sandbox mounts /dev/null over
+#   protected paths (.bashrc, .env*, .git/config, .git/hooks, ...) and creates
+#   placeholder files for the ones that don't exist, in every project. A stub
+#   .git/commondir broke `nh os switch`. Don't turn it back on.
+# - guard hook: blocks Bash commands that touch secret files, dump the
+#   environment or print tokens, and says why
 # - allow/ask: read-only gh, git fetching and nix builds skip the prompt;
 #   publishing or deleting (push, merge, gh api writes, secrets) asks
 # - env: no telemetry, error reports or auto-updates
-# Check with /status ("Enterprise managed settings (file)") and /sandbox.
+# Check with /status ("Enterprise managed settings (file)").
 {pkgs, ...}: let
   guard = pkgs.writeShellApplication {
     name = "claude-code-guard";
@@ -18,9 +21,8 @@
     text = builtins.readFile ./claude-code-guard.sh;
   };
 
-  # Commands that run outside the sandbox (excludedCommands) are not
-  # auto-allowed, so these spare the prompt for the ones that only read, build
-  # or fetch. Anything that publishes or deletes still asks.
+  # These only read, build or fetch, so they skip the prompt. Anything that
+  # publishes or deletes still asks.
   allow = map (c: "Bash(${c})") [
     "cd"
     "cd *"
@@ -111,41 +113,8 @@
       "Read(//etc/flake-agent/**)"
     ];
 
-    sandbox = {
-      enabled = true;
-      autoAllowBashIfSandboxed = true;
-      # these need the keyring, the ssh agent or the nix daemon, which the
-      # sandbox cuts off; they run outside it, still behind permissions and
-      # the guard hook
-      excludedCommands = [
-        "gh *"
-        "git push *"
-        "git pull *"
-        "git fetch *"
-        "git clone *"
-        "nix *"
-        "nix-shell *"
-        "nh *"
-      ];
-      # caches hold no secrets; tools fail without them
-      filesystem.allowWrite = ["~/.cache" "~/.npm"];
-      network.allowedDomains = [
-        "channels.nixos.org"
-        "*.cachix.org"
-        "*.npmjs.org"
-        "registry.yarnpkg.com"
-        "nodejs.org"
-        "github.com"
-        "*.github.com"
-        "*.githubusercontent.com"
-        "registry.npmjs.org"
-        "pypi.org"
-        "files.pythonhosted.org"
-        "crates.io"
-        "static.crates.io"
-        "cache.nixos.org"
-      ];
-    };
+    # managed, so no user or project settings file can turn it back on
+    sandbox.enabled = false;
 
     hooks.PreToolUse = [
       {
@@ -164,14 +133,11 @@
       DISABLE_TELEMETRY = "1";
       DISABLE_ERROR_REPORTING = "1";
       DISABLE_AUTOUPDATER = "1"; # nix updates it
-      # not CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: on Linux it switches off
-      # excludedCommands, so gh/nix/git push would fail in the sandbox. The
-      # shell exports no secrets, and the guard blocks env dumps.
+      # not CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: on Linux it wraps Bash in
+      # bubblewrap again. The shell exports no secrets, and the guard blocks
+      # env dumps.
     };
   };
 in {
   environment.etc."claude-code/managed-settings.json".text = builtins.toJSON settings;
-
-  # the Linux sandbox runs on these
-  environment.systemPackages = with pkgs; [bubblewrap socat];
 }

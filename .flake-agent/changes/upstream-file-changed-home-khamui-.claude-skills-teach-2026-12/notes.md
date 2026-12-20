@@ -3,19 +3,19 @@
 Upstream-only: the new lock alone changed this; the config and the agent's edits don't explain it.
 
 Finding: file-changed home:khamui/.claude/skills/teach
-Run: agent/update-2026-12-13 (2026-12-13), inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf
+Run: agent/update-2026-12-20 (2026-12-20), inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf
 
 ```diff
-Only in /nix/store/arysrpdx3xr3nl5sm34zqawmqvh81hn4-source/skills/productivity/teach: GLOSSARY-FORMAT.md
-diff -ru /nix/store/arysrpdx3xr3nl5sm34zqawmqvh81hn4-source/skills/productivity/teach/LEARNING-RECORD-FORMAT.md /nix/store/vwwbwdk29k9xjv8vnjaxygbmscvwsgnp-source/skills/productivity/teach/LEARNING-RECORD-FORMAT.md
---- /nix/store/arysrpdx3xr3nl5sm34zqawmqvh81hn4-source/skills/productivity/teach/LEARNING-RECORD-FORMAT.md	1970-01-01 01:00:01.000000000 +0100
-+++ /nix/store/vwwbwdk29k9xjv8vnjaxygbmscvwsgnp-source/skills/productivity/teach/LEARNING-RECORD-FORMAT.md	1970-01-01 01:00:01.000000000 +0100
-@@ -38,7 +38,6 @@
- ### What does _not_ qualify
+diff -ru /nix/store/vwwbwdk29k9xjv8vnjaxygbmscvwsgnp-source/skills/productivity/teach/SKILL.md /nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/teach/SKILL.md
+--- /nix/store/vwwbwdk29k9xjv8vnjaxygbmscvwsgnp-source/skills/productivity/teach/SKILL.md	1970-01-01 01:00:01.000000000 +0100
++++ /nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/teach/SKILL.md	1970-01-01 01:00:01.000000000 +0100
+@@ -94,6 +94,8 @@
  
- - Material that was merely covered. Coverage is not learning. Wait for evidence.
--- Anything already captured tersely in [[GLOSSARY.md]] as a term definition. Don't duplicate.
- - Session-by-session activity logs. Learning records are not a journal: they are decision-grade insights.
+ Knowledge should first be gathered from trusted resources. Use `RESOURCES.md` to keep track of them. Lessons should be littered with citations - links to external resources to back up any claim made. This increases the trustworthiness of the lesson.
  
- ## Supersession
++Only cite URLs you have opened this session.
++
+ For acquiring knowledge, difficulty is the enemy. It eats working memory you need for understanding.
+ 
+ ## Skills
 ```

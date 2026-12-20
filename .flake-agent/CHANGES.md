@@ -2,6 +2,57 @@
 
 Written by flake-agent, newest first.
 
+## 2026-12-20 — agent/update-2026-12-20 (green)
+
+inputs: home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 0 config changes.
+
+- ⚠ upstream `upstream-package-removed-nixos-rebuild-ng-2026-12` package-removed nixos-rebuild-ng: 27.05
+- ⚠ upstream `upstream-nvim-keymap-changed-x-plug-matchitvisualforward-2026-12` nvim-keymap-changed x <Plug>(MatchitVisualForward): :<C-U>call matchit#Match_wrapper('',1,'v')<CR>:if col("''") != col("$") | exe ":normal! m'" | endif<CR>gv`` → :<C-U>call matchit#Match_wrapper('',1,'v')<CR>:if line("''") != line(".") || col("''") != col("$") | exe ":normal! m'" | endif<CR>gv``
+- ⚠ upstream `upstream-nvim-keymap-removed-x-q-2026-12` nvim-keymap-removed x Q: mode() ==# 'V' ? ':normal! @<C-R>=reg_recorded()<CR><CR>' : 'Q'
+- ⚠ upstream `upstream-file-changed-etc-bash-logout-2026-12` file-changed etc/bash_logout
+- ⚠ upstream `upstream-file-changed-etc-bashrc-2026-12` file-changed etc/bashrc
+- ⚠ upstream `upstream-file-changed-etc-profile-2026-12` file-changed etc/profile
+- ⚠ upstream `upstream-file-changed-etc-systemd-system-2026-12` file-changed etc/systemd/system
+- ⚠ upstream `upstream-file-changed-etc-systemd-user-2026-12` file-changed etc/systemd/user
+- ⚠ upstream `upstream-file-changed-etc-udev-rules.d-2026-12` file-changed etc/udev/rules.d
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-code-review-2026-12` file-changed home:khamui/.claude/skills/code-review
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-implement-2026-12` file-changed home:khamui/.claude/skills/implement
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-improve-codebase-arc-2026-12` file-changed home:khamui/.claude/skills/improve-codebase-architecture
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-setup-matt-pocock-sk-2026-12` file-changed home:khamui/.claude/skills/setup-matt-pocock-skills
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-teach-2026-12` file-changed home:khamui/.claude/skills/teach
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-wayfinder-2026-12` file-changed home:khamui/.claude/skills/wayfinder
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-wizard-2026-12` file-changed home:khamui/.claude/skills/wizard
+
+Versions:
+
+- atuin 18.26.0 → 18.28.0
+- claude-code 2.1.337 → 2.1.347
+- firefox 162.0 → 162.0.1
+- fontconfig 2.18.3-bin → 2.18.4-bin
+- fzf 0.75.0, 0.75.0-man → 0.76.0, 0.76.0-man
+- getent-glibc 2.44-57 → 2.44-79
+- gh 2.106.1 → 2.107.0
+- glibc 2.44-57-bin → 2.44-79-bin
+- glibc-locales 2.44-57 → 2.44-79
+- google-chrome 159.0.8154.58 → 159.0.8154.107
+- lazygit 0.66.3 → 0.68.0
+- linux-pam 1.7.2, 1.7.2-doc, 1.7.2-man → 1.7.3, 1.7.3-doc, 1.7.3-man
+- nix-index-with-full-db 0.1.11 → 0.1.12
+- nixos-rebuild 27.05 (added)
+- nixos-rebuild-ng 27.05 (removed)
+- opencode 2.5.0 → 2.5.1
+- pipewire 1.6.11, 1.6.11-doc, 1.6.11-man → 1.6.12, 1.6.12-doc, 1.6.12-man
+- shadow 4.20.3, 4.20.3-man, 4.20.3-su → 4.20.4, 4.20.4-man, 4.20.4-su
+- starship 1.27.0 → 1.28.0
+- teams-for-linux 2.33.1 → 2.34.0
+- thunar 4.20.10 → 4.20.11
+- upower 1.91.5 → 1.91.6
+- wireplumber 0.5.20, 0.5.20-doc → 0.5.21, 0.5.21-doc
+- wpa_supplicant 2.12 → 2.12.2
+- xdg-desktop-portal-xapp 1.2.3 → 1.2.4
+- xfdesktop 4.20.2 → 4.20.3
+- zstd 1.5.7-bin, 1.5.7-man → 1.6.0-bin, 1.6.0-man
+
 ## 2026-12-13 — agent/update-2026-12-13 (green)
 
 inputs: home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 0 config changes.

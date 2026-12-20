@@ -18,10 +18,7 @@
       "warnings": []
     },
     "neovim": {
-      "health": [
-        "- ⚠️ WARNING Unknown filetype 'ash' (Hint: filename extension != filetype).",
-        "- ⚠️ WARNING Unknown filetype 'dash' (Hint: filename extension != filetype)."
-      ],
+      "health": [],
       "keymaps": {
         "c": {
           "<C-R><C-G>": "fnameescape(fugitive#Object(@%))"
@@ -106,6 +103,10 @@
           "<Plug>(MatchitNormalForward)": ":<C-U>call matchit#Match_wrapper('',1,'n')<CR>",
           "<Plug>(MatchitNormalMultiBackward)": ":<C-U>call matchit#MultiMatch(\"bW\", \"n\")<CR>",
           "<Plug>(MatchitNormalMultiForward)": ":<C-U>call matchit#MultiMatch(\"W\",  \"n\")<CR>",
+          "<Plug>(nvim-dir-open)": "<callback: Open directory entry>",
+          "<Plug>(nvim-dir-reload)": "<callback: Reload directory>",
+          "<Plug>(nvim-dir-up)": "<callback: Open parent directory>",
+          "<Plug>(nvim-zip-extract)": "<callback: Extract zip archive entry>",
           "<Plug>PlenaryTestFile": ":lua require('plenary.test_harness').test_file(vim.fn.expand(\"%:p\"))<CR>",
           "<Plug>fugitive:": "<callback>",
           "<Plug>fugitive:y<C-G>": ":<C-U>call setreg(v:register, fugitive#Object(@%))<CR>",
@@ -204,14 +205,13 @@
           ";hr": "<callback: Reset hunk [Gitsigns]>",
           ";hs": "<callback: Stage hunk [Gitsigns]>",
           "<Plug>(MatchitVisualBackward)": ":<C-U>call matchit#Match_wrapper('',0,'v')<CR>m'gv``",
-          "<Plug>(MatchitVisualForward)": ":<C-U>call matchit#Match_wrapper('',1,'v')<CR>:if col(\"''\") != col(\"$\") | exe \":normal! m'\" | endif<CR>gv``",
+          "<Plug>(MatchitVisualForward)": ":<C-U>call matchit#Match_wrapper('',1,'v')<CR>:if line(\"''\") != line(\".\") || col(\"''\") != col(\"$\") | exe \":normal! m'\" | endif<CR>gv``",
           "<Plug>(MatchitVisualMultiBackward)": ":<C-U>call matchit#MultiMatch(\"bW\", \"n\")<CR>m'gv``",
           "<Plug>(MatchitVisualMultiForward)": ":<C-U>call matchit#MultiMatch(\"W\",  \"n\")<CR>m'gv``",
           "<Plug>(MatchitVisualTextObject)": "<Plug>(MatchitVisualMultiBackward)o<Plug>(MatchitVisualMultiForward)",
           "@": "mode() ==# 'V' ? ':normal! @'.getcharstr().'<CR>' : '@'",
           "H": "0",
           "L": "$",
-          "Q": "mode() ==# 'V' ? ':normal! @<C-R>=reg_recorded()<CR><CR>' : 'Q'",
           "[%": "<Plug>(MatchitVisualMultiBackward)",
           "[N": "<callback: Select previous sibling node>",
           "[n": "<callback: Select previous node>",
@@ -242,7 +242,7 @@
           "workspaceRequired": false
         },
         "lua-language-server": {
-          "cmd": "/nix/store/lua-language-server-3.19.2/bin/lua-language-server",
+          "cmd": "/nix/store/lua-language-server-3.19.4/bin/lua-language-server",
           "filetypes": [
             "lua"
           ],
@@ -288,6 +288,7 @@
         "bash",
         "c",
         "css",
+        "diff",
         "html",
         "javascript",
         "lua",
@@ -343,6 +344,7 @@
         "nvim.difftool",
         "nvim.tohtml",
         "nvim.undotree",
+        "old-zip",
         "plenary-nvim",
         "rtp-nvim",
         "runtime",
@@ -702,7 +704,8 @@
         "fox": "firefox -width 812 -height 1084",
         "hist": "git log --oneline --graph --decorate --all",
         "k": "cd ~",
-        "ls": "ls -alrt -G",
+        "ls": "eza -la --git-ignore",
+        "lsall": "command ls -la",
         "r": "rm -rfv",
         "run-help": "man",
         "s": "git_status",

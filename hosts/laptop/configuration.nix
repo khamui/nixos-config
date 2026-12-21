@@ -72,9 +72,8 @@
       RESTORE_THRESHOLDS_ON_BAT = 1;
       RESTORE_THRESHOLDS_ON_AC = 1;
 
-      # You can also tune power modes
-      TLP_DEFAULT_MODE = "BAT";
-      TLP_PERSISTENT_DEFAULT = 1;
+      # Follow the charger: *_ON_AC when plugged in, *_ON_BAT otherwise
+      TLP_AUTO_SWITCH = 1;
     };
   };
 
@@ -118,6 +117,17 @@
     tokenFile = "/etc/flake-agent/claude-token";
   };
 
+  # Kdenlive defaults; ~/.config/kdenliverc (written by the GUI) overrides them.
+  # VAAPI encoders are detected by Kdenlive itself on first run. VAAPI decoding
+  # (hwDecoding=vaapi) is left off: measured ~20% slower on 720p H.264.
+  environment.etc."xdg/kdenliverc".text = ''
+    [project]
+    enableproxy=true
+    generateproxy=true
+    proxyminsize=2000
+    proxyscale=1280
+  '';
+
   environment.systemPackages = with pkgs; [
     xfce4-genmon-plugin # panel: `flake-agent status --panel`, period 60 s
     networkmanagerapplet
@@ -128,6 +138,7 @@
     claude-code
     google-chrome
     teams-for-linux
+    kdePackages.kdenlive
     gh
     (pkgs.wrapOBS {
       plugins = with pkgs.obs-studio-plugins; [

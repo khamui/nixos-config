@@ -2,6 +2,48 @@
 
 Written by flake-agent, newest first.
 
+## 2026-12-27 — agent/update-2026-12-27 (green)
+
+inputs: home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 0 config changes.
+
+- ⚠ upstream `upstream-binary-removed-user-khamui-corepack-2026-12` binary-removed user:khamui/corepack: nodejs-slim-24.22.3-corepack
+- ⚠ upstream `upstream-file-changed-etc-systemd-system-2026-12` file-changed etc/systemd/system
+- ⚠ upstream `upstream-file-changed-etc-systemd-user-2026-12` file-changed etc/systemd/user
+- ⚠ upstream `upstream-file-changed-etc-udev-rules.d-2026-12` file-changed etc/udev/rules.d
+- ⚠ upstream `upstream-file-changed-home-khamui-.claude-skills-domain-modeling-2026-12` file-changed home:khamui/.claude/skills/domain-modeling
+- ⚠ upstream `upstream-file-changed-home-khamui-.config-direnv-lib-hm-nix-direnv.sh-2026-12` file-changed home:khamui/.config/direnv/lib/hm-nix-direnv.sh
+
+Versions:
+
+- bind 9.20.31-host, 9.20.31-man → 9.20.32-host, 9.20.32-man
+- claude-code 2.1.347 → 2.1.358
+- cups 2.4.20, 2.4.20-man → 2.4.21, 2.4.21-man
+- curl 8.23.0-bin, 8.23.0-man → 8.24.0-bin, 8.24.0-man
+- dbus 1.16.4, 1.16.4-doc, 1.16.4-man → 1.16.6, 1.16.6-doc, 1.16.6-man
+- delta 0.23.0 → 0.25.0
+- firefox 162.0.1 → 162.0.2
+- gawk 5.4.1, 5.4.1-info, 5.4.1-man → 5.4.2, 5.4.2-info, 5.4.2-man
+- getent-glibc 2.44-79 → 2.44-94
+- gh 2.107.0 → 2.108.0
+- glibc 2.44-79-bin → 2.44-94-bin
+- glibc-locales 2.44-79 → 2.44-94
+- google-chrome 159.0.8154.107 → 159.0.8154.112
+- kmod 31, 31-man → 34.2, 34.2-man
+- libxfce4ui 4.20.2 → 4.20.3
+- linux-pam 1.7.3, 1.7.3-doc, 1.7.3-man → 1.7.4, 1.7.4-doc, 1.7.4-man
+- man-db 2.13.1, 2.13.1-doc → 2.13.3, 2.13.3-doc
+- nano 9.3, 9.3-doc, 9.3-info, 9.3-man → 9.4, 9.4-doc, 9.4-info, 9.4-man
+- nix 2.35.6, 2.35.6-doc, 2.35.6-man → 2.35.6+1, 2.35.6+1-doc, 2.35.6+1-man
+- nodejs 24.22.3 → 26.15.1
+- opencode 2.5.1 → 2.6.7
+- starship 1.28.0 → 1.28.1
+- teams-for-linux 2.34.0 → 2.35.1
+- xfce4-panel 4.20.8 → 4.20.9
+- xfce4-session 4.20.4 → 4.20.5
+- xterm 412 → 414
+- zsh 5.9.2, 5.9.2-man → 5.9.3, 5.9.3-man
+- zstd 1.6.0-bin, 1.6.0-man → 1.6.0-bin, 1.6.0-doc, 1.6.0-man
+
 ## 2026-12-20 — agent/update-2026-12-20 (green)
 
 inputs: home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf, 0 config changes.

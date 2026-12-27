@@ -3,37 +3,21 @@
 Upstream-only: the new lock alone changed this; the config and the agent's edits don't explain it.
 
 Finding: file-changed home:khamui/.claude/skills/domain-modeling
-Run: agent/update-2026-12-06 (2026-12-06), inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf
+Run: agent/update-2026-12-27 (2026-12-27), inputs: alacritty-theme, home-manager, mattpocock-skills, nix-index-database, nixpkgs, nvf
 
 ```diff
-diff -ru /nix/store/b0h0kds1y228mzyik07zar9j4a0810k8-source/skills/engineering/domain-modeling/ADR-FORMAT.md /nix/store/arysrpdx3xr3nl5sm34zqawmqvh81hn4-source/skills/engineering/domain-modeling/ADR-FORMAT.md
---- /nix/store/b0h0kds1y228mzyik07zar9j4a0810k8-source/skills/engineering/domain-modeling/ADR-FORMAT.md	1970-01-01 01:00:01.000000000 +0100
-+++ /nix/store/arysrpdx3xr3nl5sm34zqawmqvh81hn4-source/skills/engineering/domain-modeling/ADR-FORMAT.md	1970-01-01 01:00:01.000000000 +0100
-@@ -18,10 +18,13 @@
+diff -ru /nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/domain-modeling/SKILL.md /nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/domain-modeling/SKILL.md
+--- /nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/domain-modeling/SKILL.md	1970-01-01 01:00:01.000000000 +0100
++++ /nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/domain-modeling/SKILL.md	1970-01-01 01:00:01.000000000 +0100
+@@ -49,6 +49,10 @@
  
- Only include these when they add genuine value. Most ADRs won't need them.
+ When the user uses vague or overloaded terms, propose a precise canonical term. "You're saying 'account': do you mean the Customer or the User? Those are different things."
  
--- **Status** frontmatter (`proposed | accepted | deprecated | superseded by ADR-NNNN`): useful when decisions are revisited
- - **Considered Options**: only when the rejected alternatives are worth remembering
- - **Consequences**: only when non-obvious downstream effects need to be called out
- 
-+## When a decision changes
++### Qualify generic nouns
 +
-+The code says _what_ the app does, and stays the source of truth for it. An ADR adds _why_. When the code moves on from an ADR, write a new ADR for the new decision, list the old approach in its Considered Options ("we did this, and dropped it, because..."), and delete the old ADR. Git keeps it. Also delete any ADR that fails the bar below.
++When a generic noun (action, event, status, type) would mean two things in one context, **qualify** it with the concept that owns it: **Message Action**, not **Action**. Across contexts, leave it bare: the context already **qualifies** it.
 +
- ## Numbering
+ ### Discuss concrete scenarios
  
- Scan `docs/adr/` for the highest existing number and increment by one.
-diff -ru /nix/store/b0h0kds1y228mzyik07zar9j4a0810k8-source/skills/engineering/domain-modeling/SKILL.md /nix/store/arysrpdx3xr3nl5sm34zqawmqvh81hn4-source/skills/engineering/domain-modeling/SKILL.md
---- /nix/store/b0h0kds1y228mzyik07zar9j4a0810k8-source/skills/engineering/domain-modeling/SKILL.md	1970-01-01 01:00:01.000000000 +0100
-+++ /nix/store/arysrpdx3xr3nl5sm34zqawmqvh81hn4-source/skills/engineering/domain-modeling/SKILL.md	1970-01-01 01:00:01.000000000 +0100
-@@ -9,7 +9,7 @@
- 
- ## File structure
- 
--Most repos have a single context:
-+Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense:
- 
- ```
- /
+ When domain relationships are being discussed, stress-test them with specific scenarios. Invent scenarios that probe edge cases and force the user to be precise about the boundaries between concepts.
 ```

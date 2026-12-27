@@ -851,7 +851,7 @@
       },
       "completion": {
         "compinit": true,
-        "completions": 1850
+        "completions": 1856
       },
       "functions": [
         "add-zsh-hook",

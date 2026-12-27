@@ -2,47 +2,47 @@
   "files": {
     "etc/NetworkManager/NetworkManager.conf": {
       "hash": "1965ddc456430d396015ccdc57a800ee01c6035a5767685dc163fd8c369a7a1f",
-      "path": "/nix/store/2v5kbwx26sqwxrrqnygxd8m81smlsnhv-NetworkManager.conf"
+      "path": "/nix/store/b89r20waw22wn3f2lvb3n3ccdk7m2vm6-NetworkManager.conf"
     },
     "etc/NetworkManager/dispatcher.d/99tlp-rdw-nm": {
       "hash": "77af246af0f550b55ada6ef8d35b55c54a632711ab2d8e32cc155e6f313027fc",
-      "path": "/nix/store/m8dq6iqlfs76s6fkm05i27vz8rks4rf5-tlp-1.10.2/lib/NetworkManager/dispatcher.d/99tlp-rdw-nm"
+      "path": "/nix/store/j5g3bb37i3nlcx6vydj6qn0bhln7d0gz-tlp-1.10.2/lib/NetworkManager/dispatcher.d/99tlp-rdw-nm"
     },
     "etc/UPower/UPower.conf": {
       "hash": "14745c8190ba5628a6a13e19110a5b7f06f494e8a84c491aef920a040c686497",
-      "path": "/nix/store/66n0a1fz3h4rcms7y02vqcd71bn90b55-etc-UPower-UPower.conf"
+      "path": "/nix/store/ff499xddrqa1z8a5sj4jv0ibpqig6qam-etc-UPower-UPower.conf"
     },
     "etc/X11/xorg.conf.d/00-keyboard.conf": {
       "hash": "1c35a9bf1c13fc4a9b129004132b9aa2a8a5db44db9ce3b9f9e542695848fe9e",
-      "path": "/nix/store/ll3gbxihx36whcra0ihhmrjy2swmbh42-etc-X11-xorg.conf.d-00-keyboard.conf"
+      "path": "/nix/store/2vppqxfidavgdqk4531n81jdd9hv7kpa-etc-X11-xorg.conf.d-00-keyboard.conf"
     },
     "etc/X11/xorg.conf.d/10-evdev.conf": {
       "hash": "979ae1ed10ece98fdf9812ae3fe7198859703e6b96829373f7b7bf445a7cf6b1",
-      "path": "/nix/store/lqk0v988hla6cpwfhlmh289mm87w33yb-xf86-input-evdev-2.11.0/share/X11/xorg.conf.d/10-evdev.conf"
+      "path": "/nix/store/8dfl3pir8vf8af5phh919z6vma0yih12-xf86-input-evdev-2.11.0/share/X11/xorg.conf.d/10-evdev.conf"
     },
     "etc/X11/xorg.conf.d/40-libinput.conf": {
       "hash": "05009d632170ecfedaa9aa566cf5ac1334d7fae3290e89fbf2e8d085c50f428b",
-      "path": "/nix/store/1q4sbmkd2nr4qspya9fpnrwvan2c6djr-xf86-input-libinput-1.5.0/share/X11/xorg.conf.d/40-libinput.conf"
+      "path": "/nix/store/8qar06vc07h9h1q8011p90323bkkbc43-xf86-input-libinput-1.5.0/share/X11/xorg.conf.d/40-libinput.conf"
     },
     "etc/alsa/conf.d/49-pipewire-modules.conf": {
       "hash": "d654e32a24e5b3986574b7d177e3505eb977b98a05bc925b4e127a76839838cf",
-      "path": "/nix/store/zrr6ii6ci6qmzawhn6ns7zymidr492lw-etc-alsa-conf.d-49-pipewire-modules.conf"
+      "path": "/nix/store/whhkk3v2cgklsjlyd9jyk7fsxshzh3w6-etc-alsa-conf.d-49-pipewire-modules.conf"
     },
     "etc/alsa/conf.d/50-pipewire.conf": {
       "hash": "101d1b134d1a0ce4c5a0e5a4264f63aa263c05073712c458cb433caeb25bea0b",
-      "path": "/nix/store/wqxalvhdck5pdxyfmjshjdlfvpbma095-pipewire-1.6.12/share/alsa/alsa.conf.d/50-pipewire.conf"
+      "path": "/nix/store/qq7ad6iwfcjaa2f5j00dxfrfcm5lcyz5-pipewire-1.6.12/share/alsa/alsa.conf.d/50-pipewire.conf"
     },
     "etc/alsa/conf.d/99-pipewire-default.conf": {
       "hash": "f52f257069a93f698a496fc433c2d946a4dc0ed81e1f9c634a2e41da01636bca",
-      "path": "/nix/store/wqxalvhdck5pdxyfmjshjdlfvpbma095-pipewire-1.6.12/share/alsa/alsa.conf.d/99-pipewire-default.conf"
+      "path": "/nix/store/qq7ad6iwfcjaa2f5j00dxfrfcm5lcyz5-pipewire-1.6.12/share/alsa/alsa.conf.d/99-pipewire-default.conf"
     },
     "etc/bash_logout": {
       "hash": "40324b90f8275a8e2ee03a10c2ecdafec2654692c81f0933031beedf2edacf92",
-      "path": "/nix/store/690yssngb0vy22l95n55hczy63c291q9-etc-bash_logout"
+      "path": "/nix/store/yn6lrjn96s4w1l1mgikl205c5smlcj8c-etc-bash_logout"
     },
     "etc/bashrc": {
       "hash": "1d9cb364e99469e8291e206fc1117618186b12e32ca0cdae3bbd5fc4de8c393b",
-      "path": "/nix/store/gym511scp686znvk11lwyarqiz8r43ks-etc-bashrc"
+      "path": "/nix/store/3ap0yk5sxz7bnmran58x0am0w4hkglbl-etc-bashrc"
     },
     "etc/binfmt.d/nixos.conf": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -50,107 +50,107 @@
     },
     "etc/bluetooth/input.conf": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/7rpb1m1cc76z49r2y8ymm62145bpcx3f-input.conf"
+      "path": "/nix/store/jl3waxfaxcsk4jl72d8whmdj5r8qv5s9-input.conf"
     },
     "etc/bluetooth/main.conf": {
       "hash": "f074dbd92a0a73dc2e8abf0df033121bf8e1c39046f98346c1a86fe6bbb35dae",
-      "path": "/nix/store/x9nzxvkpr3aqijd8azaia9fmpczs4lfz-main.conf"
+      "path": "/nix/store/4d5b445zckbf62dj4lwcxm57j90g1iq4-main.conf"
     },
     "etc/bluetooth/network.conf": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/ian5nc4q9ccbiz9y0x1k55687hcfs9av-network.conf"
+      "path": "/nix/store/xl7vyx58zf34s2m44sky2zfh45ln91g1-network.conf"
     },
     "etc/claude-code/managed-settings.json": {
       "hash": "660bc73fc69c74ccb7d2548e3fa4e4927a7137da7a325eec65a01355ced026bf",
-      "path": "/nix/store/ka676jbg04dd1hq8hqf5bin5zw20514s-etc-claude-code-managed-settings.json"
+      "path": "/nix/store/aji3pi847lidjmc9s0wdginxrbdcrrsx-etc-claude-code-managed-settings.json"
     },
     "etc/cups": {
       "hash": "524be7a81468725c935562ddaa32378ca1e77aa8335ec382806f17cbb9f91e82",
       "path": "/var/lib/cups"
     },
     "etc/dbus-1": {
-      "hash": "aeca9b81320fcfa1ff32557409663dba8b3c348c33f77a2d98aaaeaf0305ddec",
-      "path": "/nix/store/55jr5qd30lr38kpy0gdlmk0pq3wnf2rf-dbus-1"
+      "hash": "852e9837ca9103d840d9cbf4ba5e6cca66575234233575fc7cbfe19c73e5b756",
+      "path": "/nix/store/7n45jqjzn6b52kghcwgp8vnvzwif2grb-dbus-1"
     },
     "etc/default/useradd": {
       "hash": "d424d4e4dc050567fa34ff4b95aef5397a913d7e02a6182ad32cddf92eb807c3",
-      "path": "/nix/store/mdx73ccj7cayna6rfipp4w3qlhifcva5-useradd"
+      "path": "/nix/store/qykjb1y398j60mq98a9zwa64mpi9c24z-useradd"
     },
     "etc/environment.d/50-systemd-path.conf": {
       "hash": "312ec13e897d18cb4c9eca41a194fd8566cd6122982bf03026b6437b555c4e28",
-      "path": "/nix/store/spkk5c9wcx0qn3ij96wfvid0gzy8d02z-etc-environment.d-50-systemd-path.conf"
+      "path": "/nix/store/797r6fiqrhwls6nk13ykgrba4gkh5634-etc-environment.d-50-systemd-path.conf"
     },
     "etc/firefox/policies/policies.json": {
       "hash": "677dc784e5420dd8601d68c25bba139cc4a5fb5262e7dd1a359e8dea0c6ef311",
-      "path": "/nix/store/sak6a4r4fac4pywjcia88p96kkm9ff3y-firefox-policies.json"
+      "path": "/nix/store/wii6lgjhlb7k0xf09n5a0v9rrqcfqdr6-firefox-policies.json"
     },
     "etc/flake-agent/config.json": {
       "hash": "3aa0192df59d022f884695edbbc5466d3c3006ce238119334a747180b9557612",
-      "path": "/nix/store/qyx74sc59fqnb2yv70h2iya709191sxy-flake-agent.json"
+      "path": "/nix/store/f0p32drb7y9r5dhh1hb0dqr67jkgp9pa-flake-agent.json"
     },
     "etc/fonts": {
       "hash": "910952f1ef444cc64cff7d84a62d6821a06086f86440854ce72299b324339d72",
-      "path": "/nix/store/h75ya6jagw4ab6jpgqbihcjs9lpfixj1-fontconfig-conf/etc/fonts"
+      "path": "/nix/store/7k1bx0l7x1pcc32pq6fl92p76lss258a-fontconfig-conf/etc/fonts"
     },
     "etc/fstab": {
       "hash": "9759cd29f4e64f225a053ca845eeeacd0de0d47e18cacb7234b6f96f3f7eb039",
-      "path": "/nix/store/8i1mfcwp95brn3axr9vadlj939k3sjg0-etc-fstab"
+      "path": "/nix/store/q8xxb535825xw6dnw55fals21fkwypvs-etc-fstab"
     },
     "etc/fuse.conf": {
       "hash": "12705dee38f963318d16385a5647745413c865b793089b7466c50a2004e41425",
-      "path": "/nix/store/9lhpa7asvsq1ajf3s8dwrvrcp2hz9jav-etc-fuse.conf"
+      "path": "/nix/store/wfmk2xi2niznnfvplmdcri5d7bspiaki-etc-fuse.conf"
     },
     "etc/fwupd/fwupd.conf": {
       "hash": "2fe7ba0856d6b32a8d77a0f410765c4afbb4c198bc4acd2f89e43df00c5a44db",
-      "path": "/nix/store/d970sx7pvr36dc77c6jq8l7cbmf7f793-fwupd.conf"
+      "path": "/nix/store/rra6n0qxpcff6xn939llshrwcm3rhj1j-fwupd.conf"
     },
     "etc/fwupd/fwupd.conf.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/fwupd/fwupd.conf.gid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/fwupd/fwupd.conf.gid"
     },
     "etc/fwupd/fwupd.conf.mode": {
       "hash": "44fcc4d74c02f8b43859225eda608a8bce8392e88d6e471c0e0eacd8400f48ab",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/fwupd/fwupd.conf.mode"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/fwupd/fwupd.conf.mode"
     },
     "etc/fwupd/fwupd.conf.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/fwupd/fwupd.conf.uid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/fwupd/fwupd.conf.uid"
     },
     "etc/fwupd/remotes.d/lvfs-embargo.conf": {
       "hash": "1389f32598cebdf9aa69b7d59e26ca5c099a2ce1a4a8bb9c8886f0b878d28f58",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/fwupd/remotes.d/lvfs-embargo.conf"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/fwupd/remotes.d/lvfs-embargo.conf"
     },
     "etc/fwupd/remotes.d/lvfs-testing.conf": {
       "hash": "a7f9cad7cf83d0adbc9635b2f6e9f8b1fd92345d463cb6fdfb67885d38701d4f",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/fwupd/remotes.d/lvfs-testing.conf"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/fwupd/remotes.d/lvfs-testing.conf"
     },
     "etc/fwupd/remotes.d/lvfs.conf": {
       "hash": "db9d7a27a9db4f3736605724492d12ac52dcf8f3864dd24aa3a9c9f5ad0bf9a5",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/fwupd/remotes.d/lvfs.conf"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/fwupd/remotes.d/lvfs.conf"
     },
     "etc/fwupd/remotes.d/vendor-directory.conf": {
       "hash": "87d635f538b76c726679a04dd0188c4dbe4bd42038c92768ac6964cd26e18e1a",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/fwupd/remotes.d/vendor-directory.conf"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/fwupd/remotes.d/vendor-directory.conf"
     },
     "etc/fwupd/remotes.d/vendor.conf": {
       "hash": "87e5dff8ab41a02dec9258d0b735b079bcd1041150cb4ae0cebe3ee947954171",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/fwupd/remotes.d/vendor.conf"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/fwupd/remotes.d/vendor.conf"
     },
     "etc/gai.conf": {
       "hash": "269f2b2a3a5727ee9159d19a67a2e5515fd088f5bff9c8848dd7f988a573ca74",
-      "path": "/nix/store/1437gdkhjk107kfjqca65jfkqj6yr8fp-etc-gai.conf"
+      "path": "/nix/store/lnq80fhfmpsfdwi0mhxkm1ycwghwyxv6-etc-gai.conf"
     },
     "etc/host.conf": {
       "hash": "380f5fe21d755923b44203b58ca3c8b9681c485d152bd5d7e3914f67d821d32a",
-      "path": "/nix/store/7wa7f6v103s00k5069j6i0gk96bxzpj7-etc-host.conf"
+      "path": "/nix/store/236a49z2ygqvn26zm1ywxwydq7hc1173-etc-host.conf"
     },
     "etc/hostname": {
       "hash": "36c0c5247d2aab0fa78f843f4a407c68cc85380cc1c777c48125860e62aa7007",
-      "path": "/nix/store/6mkc6wryzagi16j081kcm6j3izrxlr8k-etc-hostname"
+      "path": "/nix/store/cjzbw90gqjv6377iwkxylbarsraapmdb-etc-hostname"
     },
     "etc/hosts": {
       "hash": "81bc6cecdb2346a54e22eeb9f5254fdfe08f8a6b21509225573415851564351b",
-      "path": "/nix/store/wqb4c2fvj55lnbcs8mpjmmhh1abgi7pw-hosts"
+      "path": "/nix/store/w3mklqxdlxsvb418zh78s2zjvrxcf90j-hosts"
     },
     "etc/inputrc": {
       "hash": "59660bdd0176efcbae35a811c9bb492fe6388cee36ec4775c82c249cc2c9641b",
@@ -158,563 +158,567 @@
     },
     "etc/ipsec.secrets": {
       "hash": "43a5834932856640614f67446431786b9378bdf2c90971b1fc2e96018920dd98",
-      "path": "/nix/store/r6s92hxx7g1p8aprzv15by2cgmd693a7-etc-ipsec.secrets"
+      "path": "/nix/store/glqpsyabad3bq3x5xd8s29lvk3f0d674-etc-ipsec.secrets"
     },
     "etc/issue": {
-      "hash": "1a8a7ae336ac487de5ee283191db872d8f9715448902eb708dbe2c80f149f9fc",
-      "path": "/nix/store/crbwz7wllm1y066x2r2504ny8wpwhlx0-issue"
+      "hash": "85741803cb81227046e6426662a54bf32af8b912f5bcde03372d49f7adea9920",
+      "path": "/nix/store/sfx9bqy39ghryw247brxsw710sl8ya64-issue"
     },
     "etc/kbd": {
       "hash": "5582c8d83d32fff3612e6d2335e70a31a50d21a1483bcaaa308639ddc77de486",
-      "path": "/nix/store/hdr0jj6b5hp3cxn640cw34791zv6l3hi-console-env/share"
+      "path": "/nix/store/ybfx41031329i42gf03v84pgr26h8751-console-env/share"
     },
     "etc/libblockdev/3/conf.d/00-default.cfg": {
       "hash": "6afa00a0215b73f1349897e2440fef98ec2a233f278075c3612a01ea72ce8971",
-      "path": "/nix/store/6d8l7kq5z7ggwyv3z0p7cgrwg85n6lr5-libblockdev-3.5.0/etc/libblockdev/3/conf.d/00-default.cfg"
+      "path": "/nix/store/102b521qcxybk001p104997si2vi3zch-libblockdev-3.5.0/etc/libblockdev/3/conf.d/00-default.cfg"
     },
     "etc/libblockdev/3/conf.d/10-lvm-dbus.cfg": {
       "hash": "e65fa1a3eb47fa0b98dcd6155cc19b10ac4bb9554ddcd7742f1b886fe22b8cde",
-      "path": "/nix/store/6d8l7kq5z7ggwyv3z0p7cgrwg85n6lr5-libblockdev-3.5.0/etc/libblockdev/3/conf.d/10-lvm-dbus.cfg"
+      "path": "/nix/store/102b521qcxybk001p104997si2vi3zch-libblockdev-3.5.0/etc/libblockdev/3/conf.d/10-lvm-dbus.cfg"
     },
     "etc/lightdm/lightdm-gtk-greeter.conf": {
       "hash": "321648154a7e02307716d5223647aee8b9d7239dd55a928a2b1673b162ec3c8b",
-      "path": "/nix/store/2k2kficcajdb8zllhx4bipy5as49az6k-lightdm-gtk-greeter.conf"
+      "path": "/nix/store/qdjw5mgch585z3c6ards6qgskpi4z2hm-lightdm-gtk-greeter.conf"
     },
     "etc/lightdm/lightdm.conf": {
       "hash": "493b105d4babcf559836436db1f70f51f5cd2fdd9cd29c58f06883beccd98188",
-      "path": "/nix/store/965ya0bw0jlb1m65fkw5d80l2l2g0a9f-lightdm.conf"
+      "path": "/nix/store/vf5vmj811h75w67b32j1nywhy1m0qn7s-lightdm.conf"
     },
     "etc/lightdm/users.conf": {
       "hash": "62b5a16b0442f38be5c2de46b500f06b00eefa4e3afcff5038280d4c8973fe68",
-      "path": "/nix/store/3nhvj1w4sh11kcyq3jj9199p6mscnsm4-users.conf"
+      "path": "/nix/store/km9piv5mf3x8292ipg0svsfyz0dv2m9y-users.conf"
     },
     "etc/locale.conf": {
       "hash": "a4a20a8bed75f6f175c71f3e2691211cfbaa4e73b50647fec54168c706941a59",
-      "path": "/nix/store/lfjz6i9ykvp983krdwazkqcjbdkqrba6-locale.conf"
+      "path": "/nix/store/ylk9jhzgzwb9lyq79jq0c0a88b8p8k0f-locale.conf"
     },
     "etc/localtime": {
       "hash": "f8331486e91af174aa1bef0419c44f2c5d62623b622466bee5163a60ba354383",
-      "path": "/nix/store/3y4v0xwjyr7mv8k9qmp72qk6dhzcdd8s-tzdata-2026f/share/zoneinfo/Europe/Berlin"
+      "path": "/nix/store/iwd7kh1qhwy4zchb8bgf8kv1jhhgl62c-tzdata-2026f/share/zoneinfo/Europe/Berlin"
     },
     "etc/localtime.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/localtime.gid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/localtime.gid"
     },
     "etc/localtime.mode": {
       "hash": "04a3b646e1e2964422971fbe75e9d84fe807587a89bfae73329537143934ddfa",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/localtime.mode"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/localtime.mode"
     },
     "etc/localtime.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/localtime.uid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/localtime.uid"
     },
     "etc/login.defs": {
       "hash": "a3ddd17ddce7a279ff860b68f6c0ef3c64860f089158b100cc5733dd375d2008",
-      "path": "/nix/store/21zd9q5jjz1vkryawqjjwmln6bvwx3ic-login.defs"
+      "path": "/nix/store/7x11w17wjqzrcrm5c0fy1lax11pr4i77-login.defs"
     },
     "etc/logrotate.conf": {
       "hash": "4f1d89648890846488a313b6ef0765a84f2cdcfcecf10db5874b53e8b4214245",
-      "path": "/nix/store/2qvhbvvddhc2fbvzpnvh06jwi27kndxz-logrotate.conf"
+      "path": "/nix/store/vchp2kb9a56i5pqsaj4saq4yjs7mbb3g-logrotate.conf"
     },
     "etc/logrotate.conf.gid": {
       "hash": "53175bcc0524f37b47062fafdda28e3f8eb91d519ca0a184ca71bbebe72f969a",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/logrotate.conf.gid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/logrotate.conf.gid"
     },
     "etc/logrotate.conf.mode": {
       "hash": "75d9e806bb13d2abd85e22c8ec1667f7f094fafb614b349458643da2cdb79b34",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/logrotate.conf.mode"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/logrotate.conf.mode"
     },
     "etc/logrotate.conf.uid": {
       "hash": "53175bcc0524f37b47062fafdda28e3f8eb91d519ca0a184ca71bbebe72f969a",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/logrotate.conf.uid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/logrotate.conf.uid"
     },
     "etc/lsb-release": {
       "hash": "e521e5f1ddc2b7198bd56b265a842cb03fed7198c7b910761f0105e5e269e5b5",
-      "path": "/nix/store/4wnmgjqhfjsmy9if0zaqbdm32js2j5xb-etc-lsb-release"
+      "path": "/nix/store/nfcllaanfgnb0sw19hpfi996jcs1gg4f-etc-lsb-release"
     },
     "etc/lvm/lvm.conf": {
       "hash": "baa8fc9a41dc06d04bd6739b8d83bcb187c0a09a6643ffa2122aa67baee3ec36",
-      "path": "/nix/store/9jzbyfx9af1z7z14k0i2lppiy15ar4sg-etc-lvm-lvm.conf"
+      "path": "/nix/store/jwqd01fwp3pgz716896yk8zna2xydm41-etc-lvm-lvm.conf"
     },
     "etc/man_db.conf": {
       "hash": "3f7c7e1e5f8dd2061daeed4265023f22f4b55f47bc92c03624f9c34f7fbdd5f5",
-      "path": "/nix/store/519wh16vhq9bx050sry717wmmah5bv7f-etc-man_db.conf"
+      "path": "/nix/store/a5y9bmk35x7csg6xkz38f8jrqv4dgf4c-etc-man_db.conf"
     },
     "etc/modprobe.d/debian.conf": {
       "hash": "1fdec4985b23cc8560990da89c4e66f497aaa97d54c1fb3f5c094bef40299af7",
-      "path": "/nix/store/m9ki3c099kpb5fb6ifx0mmvbngjl5m7q-kmod-debian-aliases.conf-30+20230601-2"
+      "path": "/nix/store/ydv233ing3pp2r9shlr1l9x59vqkc74b-kmod-debian-aliases.conf-30+20230601-2"
     },
     "etc/modprobe.d/firmware.conf": {
       "hash": "2e04b818aba1024a25e1c116150e9db816708d752505a12b18853149d4898bfd",
-      "path": "/nix/store/ms9aq7zy92ynmpn3mj6v9njssp9nyn4m-etc-modprobe.d-firmware.conf"
+      "path": "/nix/store/41qk4szml1qq5iz6mz40h96ci3yphw3v-etc-modprobe.d-firmware.conf"
     },
     "etc/modprobe.d/nixos.conf": {
       "hash": "8647b2266dc0703d3d7a172e326def381ae1ab027df35fda2d4b1aa4a689361b",
-      "path": "/nix/store/zn7a1il0apb84cjacirl9n1l80y8rvhd-etc-modprobe.d-nixos.conf"
+      "path": "/nix/store/f06jwbvxf07i7dsf3h87y61z4lbma2xr-etc-modprobe.d-nixos.conf"
     },
     "etc/modprobe.d/systemd.conf": {
       "hash": "e5a3958cbd3684b63f3cada6604469cc56f727b106d5524daf5aefa6935a48ce",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/lib/modprobe.d/systemd.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/lib/modprobe.d/systemd.conf"
     },
     "etc/modprobe.d/ubuntu.conf": {
       "hash": "168f891ef68036a677b7918c3d362feeb09ccf678380443e7dc6a1b7f6005e10",
-      "path": "/nix/store/33sz118j0zx4vh8vyj0cxxc5j286x3n9-kmod-blacklist-31+20240202-2ubuntu8/modprobe.conf"
+      "path": "/nix/store/w4jp64g4zkhpxnm79hl948nlvwhw8bcn-kmod-blacklist-31+20240202-2ubuntu8/modprobe.conf"
     },
     "etc/modules-load.d/nixos.conf": {
       "hash": "ddda51cfebda001acca2d259bb5245c79fec6d6c97cf7fe704a5b419453eec3e",
-      "path": "/nix/store/jfdgv4nsqi0mwd90wd24zangcilgv3zz-nixos.conf"
+      "path": "/nix/store/8pchyhigi3ay1hm58b0jqsmi62aar5wf-nixos.conf"
     },
     "etc/mtab": {
-      "hash": "9cd4cde2c923d35431563157b4db8cbff5b342353c3c48207a44c50a09590bb8",
-      "path": "/proc/147873/mounts"
+      "hash": "b2e8f14597280f305cd71281f4eb82990619adede2d33c902d904a6f548dbbd0",
+      "path": "/proc/101944/mounts"
     },
     "etc/mtab.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/mtab.gid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/mtab.gid"
     },
     "etc/mtab.mode": {
       "hash": "04a3b646e1e2964422971fbe75e9d84fe807587a89bfae73329537143934ddfa",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/mtab.mode"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/mtab.mode"
     },
     "etc/mtab.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/mtab.uid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/mtab.uid"
     },
     "etc/nanorc": {
-      "hash": "7675439269689503b3fc8166aa9d68a5558130056a2f252269463cf23cbd20b2",
-      "path": "/nix/store/qwvnbc3v65fnjjs1lmg8brrzd8dx21h2-etc-nanorc"
+      "hash": "f67f33b326bc41c39081238f995e35c80899251dccb43bb94c70f21787d3bbe6",
+      "path": "/nix/store/s9z8ljygihf3pqxy3mwazhc58vqdk5rk-etc-nanorc"
     },
     "etc/netgroup": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/z1lqdn22n4nlaf9knmzwnb2459aw9pp8-etc-netgroup"
+      "path": "/nix/store/qy1waadz5zy4k2abh32a2ylsa62sqika-etc-netgroup"
     },
     "etc/nix/nix.conf": {
       "hash": "300b4e51532876f09e7d8f2b41b5a53b609b14761501e4e671d7ec4a8f2355c3",
-      "path": "/nix/store/va6mg5n5dspyz49cslj6pc4zkiknmgdp-nix.conf"
+      "path": "/nix/store/awrj9h75pzcnz5ccll3dyiz2d5z359mx-nix.conf"
     },
     "etc/nix/registry.json": {
       "hash": "f883dda2c72c1e04f780201915437715faea7fc8bf9d0f155c2d057b477fdd46",
-      "path": "/nix/store/rakcv2lrfpfz44idkg7p1caadqna40fg-etc-nix-registry.json"
+      "path": "/nix/store/a0g7xpx8bap7k5cpamxamc2y28al65h3-etc-nix-registry.json"
     },
     "etc/nscd.conf": {
       "hash": "7f6709696492694df6953aa3ac45caf749622cacb6db0de392f70196a7a06ceb",
-      "path": "/nix/store/mp12ssdkxz5bza7gqpvrsc2y0ls9zwp2-etc-nscd.conf"
+      "path": "/nix/store/8pqmrnpfbzd4r7zrx2ilm8icqhjgn27j-etc-nscd.conf"
     },
     "etc/nsswitch.conf": {
       "hash": "1f3e38dac596965527663f2972b4d67074a32bb0b73d8575eb26b42f8bafd1f4",
-      "path": "/nix/store/ilg85xj9ax4h1nwr25nbp14lb0hzrcd0-etc-nsswitch.conf"
+      "path": "/nix/store/clzlhfvr1dj50pcqhg2mww4kvfaq8b8x-etc-nsswitch.conf"
     },
     "etc/os-release": {
-      "hash": "c176c4c91b6331332b7666e774c21a1142bad692f629ea5754f50a129b5277aa",
-      "path": "/nix/store/b31p94qmwszf7lv97s62c80jnndj2jrs-etc-os-release"
+      "hash": "023e54dd826c390f4bdb725b1b780c3ab000b905adc6827b267123c0c028203f",
+      "path": "/nix/store/qgf46li4dddb0d3p57yizsqcq2xs0ah5-etc-os-release"
     },
     "etc/pam.d/chfn": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/chfn"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/chfn"
     },
     "etc/pam.d/chpasswd": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/chpasswd"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/chpasswd"
     },
     "etc/pam.d/chsh": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/chsh"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/chsh"
     },
     "etc/pam.d/cups": {
-      "hash": "cfeebbb332ff8b475d8289e2e3324c4dc320ff54f9126478ee576fcd14b8adfc",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/cups"
+      "hash": "f9ce6a76c9e9b54e288980779091920efd4d2bc08f4dac572d9dc266ef03e8a2",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/cups"
     },
     "etc/pam.d/groupadd": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/groupadd"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/groupadd"
     },
     "etc/pam.d/groupdel": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/groupdel"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/groupdel"
     },
     "etc/pam.d/groupmems": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/groupmems"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/groupmems"
     },
     "etc/pam.d/groupmod": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/groupmod"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/groupmod"
     },
     "etc/pam.d/lightdm": {
       "hash": "8436ca87f53a6fd9577ef7697376ee09029d82a49ac125d9c38ff89ce50e3ae4",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/lightdm"
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/lightdm"
     },
     "etc/pam.d/lightdm-autologin": {
-      "hash": "498baba6216e1ec0efb8866ccb5851640bd1796d13ac3c611f258cdef7bd5ff8",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/lightdm-autologin"
+      "hash": "3da5f3e8f4ce7c47ee0a9e3d86b5cdaa25673c8d2bf76c4c1a131e5844a68bd0",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/lightdm-autologin"
     },
     "etc/pam.d/lightdm-greeter": {
-      "hash": "d698b7b64b52e80cd3cf3410090bd54f7810a61bb2caea3e25aaeaff3035c583",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/lightdm-greeter"
+      "hash": "3a9a4b8ae9da3f2a2878492484130d1573bf686f3d430e689840ef19c2e739ac",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/lightdm-greeter"
     },
     "etc/pam.d/login": {
-      "hash": "228a0c69cb015aebcdf2f8c323b8e3542b560e62cb6c4f86c4856277357dd454",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/login"
+      "hash": "196d22dcf788c23816e75d695387f76ae55c0c924d5052d2234acff3cad0312f",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/login"
     },
     "etc/pam.d/other": {
-      "hash": "0224250a4e078071951b107009495083bc58ba51e8496b0b2f37fb0d5a6420a5",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/other"
+      "hash": "91a6a9edb2816f03ae4860c166c0c1cb2758911074e74dc7912b5dba67c82248",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/other"
     },
     "etc/pam.d/passwd": {
-      "hash": "cfeebbb332ff8b475d8289e2e3324c4dc320ff54f9126478ee576fcd14b8adfc",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/passwd"
+      "hash": "f9ce6a76c9e9b54e288980779091920efd4d2bc08f4dac572d9dc266ef03e8a2",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/passwd"
     },
     "etc/pam.d/polkit-1": {
-      "hash": "cfeebbb332ff8b475d8289e2e3324c4dc320ff54f9126478ee576fcd14b8adfc",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/polkit-1"
+      "hash": "f9ce6a76c9e9b54e288980779091920efd4d2bc08f4dac572d9dc266ef03e8a2",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/polkit-1"
     },
     "etc/pam.d/runuser": {
-      "hash": "c0eadffd973bcd4840361078a6e1b96a1fbcf155f54a161a981337d00ecfdc40",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/runuser"
+      "hash": "feda263a692c7f3f7d514297ab09570f6602649ffe0881ff0cfe1a3f037796b8",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/runuser"
     },
     "etc/pam.d/runuser-l": {
-      "hash": "3a0c70098697d2e3c2cb70a5bb28a98552a1edc90652717f1f48bbf3c15a13e1",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/runuser-l"
+      "hash": "f545f94835e23632ab421d20b27288f5d624eea8c0249bfb2d2838bf3785ff8f",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/runuser-l"
     },
     "etc/pam.d/su": {
-      "hash": "e64d439dfceacaea817b9da8ca61e8dc3a8c731a12c7966ee06bd9a79f10ceab",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/su"
+      "hash": "829d24e3ac278fa7681d2d67171b9a9db574f0290ff6262fee74a4c9d3e84310",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/su"
     },
     "etc/pam.d/sudo": {
-      "hash": "cfeebbb332ff8b475d8289e2e3324c4dc320ff54f9126478ee576fcd14b8adfc",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/sudo"
+      "hash": "f9ce6a76c9e9b54e288980779091920efd4d2bc08f4dac572d9dc266ef03e8a2",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/sudo"
     },
     "etc/pam.d/systemd-run0": {
-      "hash": "d541f30a89f0116b549db9a6f923b260a9a8eb3bbdb737fce6c347f7d604d7d8",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/systemd-run0"
+      "hash": "425f7f7bb9a6e9e4a3a9c670f5552aa4c02e113996a3ece4a44893c3c3758f9d",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/systemd-run0"
     },
     "etc/pam.d/systemd-user": {
-      "hash": "b76c0da5f9039668026c9be3f340235d28847a535b23800ea1552d6b53447709",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/systemd-user"
+      "hash": "b848b34d3a15d38280e6517599962331fb58391638c523bc57d93e57b8c069b7",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/systemd-user"
     },
     "etc/pam.d/useradd": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/useradd"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/useradd"
     },
     "etc/pam.d/userdel": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/userdel"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/userdel"
     },
     "etc/pam.d/usermod": {
-      "hash": "1df3575c69d68afa87069e7e84f712b8df2027ea9e549dad51d1e41a2c651dea",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/usermod"
+      "hash": "cd45706939de60de3742ff23b9c27f2a53911d1bc1157125bac4ed60b06eb47b",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/usermod"
     },
     "etc/pam.d/vlock": {
-      "hash": "cfeebbb332ff8b475d8289e2e3324c4dc320ff54f9126478ee576fcd14b8adfc",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/vlock"
+      "hash": "f9ce6a76c9e9b54e288980779091920efd4d2bc08f4dac572d9dc266ef03e8a2",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/vlock"
     },
     "etc/pam.d/xfce4-screensaver": {
-      "hash": "cfeebbb332ff8b475d8289e2e3324c4dc320ff54f9126478ee576fcd14b8adfc",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/xfce4-screensaver"
+      "hash": "f9ce6a76c9e9b54e288980779091920efd4d2bc08f4dac572d9dc266ef03e8a2",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/xfce4-screensaver"
     },
     "etc/pam.d/xlock": {
-      "hash": "cfeebbb332ff8b475d8289e2e3324c4dc320ff54f9126478ee576fcd14b8adfc",
-      "path": "/nix/store/v9y1d3fnwk0czhfjyvqm2y3g4xb8pxs7-pam.d/xlock"
+      "hash": "f9ce6a76c9e9b54e288980779091920efd4d2bc08f4dac572d9dc266ef03e8a2",
+      "path": "/nix/store/kbzd3n4d1hhy0d1qmnbd31zk0za73a98-pam.d/xlock"
     },
     "etc/pam/environment": {
-      "hash": "73638956e9181e0ab2d0067451b4903a6a64008c78ef9fbe5b3d5ce5ae050eb5",
-      "path": "/nix/store/7fsnpcafn8r31d1cq3nwz41jm69s3q1b-etc-pam-environment"
+      "hash": "8d7d7f1d63cc9005962c388ce77d91b4650caf07deaec60bcb1a9541db99b2d0",
+      "path": "/nix/store/mnskyjpp1fv1abj66js5117xv7qlicqv-etc-pam-environment"
     },
     "etc/pipewire": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/zj7y92y4c5iaqpb9cxyg9d0fhz8mhvs2-pipewire-configs/share/pipewire"
+      "path": "/nix/store/a73qlj3p1si660l2cxn3q69nk08hdygf-pipewire-configs/share/pipewire"
     },
     "etc/pki/fwupd-metadata/LVFS-CA-2025PQ.pem": {
       "hash": "a140d047f7763e5a3a2646898752c79a4db7f071451e0fcc98c2cfce37b0c814",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/pki/fwupd-metadata/LVFS-CA-2025PQ.pem"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/pki/fwupd-metadata/LVFS-CA-2025PQ.pem"
     },
     "etc/pki/fwupd-metadata/LVFS-CA.pem": {
       "hash": "6b46718d04424994c07a2b158680b47c354c019d62cfaeec6745c8753c3b1321",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/pki/fwupd-metadata/LVFS-CA.pem"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/pki/fwupd-metadata/LVFS-CA.pem"
     },
     "etc/pki/fwupd/LVFS-CA-2025PQ.pem": {
       "hash": "a140d047f7763e5a3a2646898752c79a4db7f071451e0fcc98c2cfce37b0c814",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/pki/fwupd/LVFS-CA-2025PQ.pem"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/pki/fwupd/LVFS-CA-2025PQ.pem"
     },
     "etc/pki/fwupd/LVFS-CA.pem": {
       "hash": "6b46718d04424994c07a2b158680b47c354c019d62cfaeec6745c8753c3b1321",
-      "path": "/nix/store/kmrdrxg23v9qmfnb60qdfv4xmqy0jlbs-fwupd-2.1.10/etc/pki/fwupd/LVFS-CA.pem"
+      "path": "/nix/store/im10fg51p8jrxf17kxqqmsgi6316jqnn-fwupd-2.1.10/etc/pki/fwupd/LVFS-CA.pem"
     },
     "etc/pki/tls/certs/ca-bundle.crt": {
       "hash": "514189fbc3a9db5340d1e18b6bf07a07fc8e1f380fdf00a0868ec953cfcd9e6c",
-      "path": "/nix/store/0f1hp2gikbxmbasais78ny5icxh95c1h-nss-cacert-3.131.1/etc/ssl/certs/ca-bundle.crt"
+      "path": "/nix/store/35yx26nf0rz32my5qbw8wv89c1z5p5q1-nss-cacert-3.131.1/etc/ssl/certs/ca-bundle.crt"
     },
     "etc/polkit-1/polkitd.conf": {
       "hash": "cea1153d0883720bd51ec87e49b7e2ac64f4247851e1f65e453e51428442ef45",
-      "path": "/nix/store/5lnr8m4axdnmvv96jks5qb1r7hjhk7vg-polkitd.conf"
+      "path": "/nix/store/czw0sa1ibbl62l37s2jcrljcfi1a1ph7-polkitd.conf"
     },
     "etc/polkit-1/rules.d/10-nixos.rules": {
       "hash": "53e9a74d610f21c0a3b8d8010834c304d9d6339ba30c2972bb3784d401a0f008",
-      "path": "/nix/store/hzp5i69sw5gxs521147y6kga4644is55-etc-polkit-1-rules.d-10-nixos.rules"
+      "path": "/nix/store/x87j6xz4sbn16kfscx0hz4l3qvb0lp7n-etc-polkit-1-rules.d-10-nixos.rules"
     },
     "etc/profile": {
       "hash": "d1a07e1cdf7b29a08b38bf9932af3ca9d8aa35f26b5881be78849d527746e7bb",
-      "path": "/nix/store/8j4avhj0jwm9c5xk2lhy0irzwswinh4v-etc-profile"
+      "path": "/nix/store/pq9c15s3aa1sza7xdd6dlsnr3msgmw4g-etc-profile"
     },
     "etc/protocols": {
       "hash": "4e5305d4f7b92fd90e6b5036d8f55a07f1a02c8e54091701d7bbe145e4f011e6",
-      "path": "/nix/store/r5gq55lq81cqlxsmja9a6zm0wmh77my1-iana-etc-20251215/etc/protocols"
+      "path": "/nix/store/f2cp0k3wqgiff3msyjkhi5q8qhs1szvj-iana-etc-20251215/etc/protocols"
     },
     "etc/resolvconf.conf": {
       "hash": "585625e3d38e89af6c9e407fe3c4835033316351f5b2c861d5aa828e2921efce",
-      "path": "/nix/store/nx6ahgnlxqrlv25w2qqsyxz3dx01dpcp-etc-resolvconf.conf"
+      "path": "/nix/store/crq5vh7lqc6h6p7ns1x0icxyhy8acl2w-etc-resolvconf.conf"
     },
     "etc/rpc": {
       "hash": "3b24a975dcde688434258566813a83ce256a4c73efd7a8a9c3998327b0b4de68",
-      "path": "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79/etc/rpc"
+      "path": "/nix/store/q4ncxd1d509cmav0w39vfsavxq85ljrl-glibc-2.44-94/etc/rpc"
     },
     "etc/services": {
       "hash": "bfbba82cdc36368fe4b72a11286332475646f392d57d1cab6136c84f3ce1c971",
-      "path": "/nix/store/r5gq55lq81cqlxsmja9a6zm0wmh77my1-iana-etc-20251215/etc/services"
+      "path": "/nix/store/f2cp0k3wqgiff3msyjkhi5q8qhs1szvj-iana-etc-20251215/etc/services"
     },
     "etc/set-environment": {
-      "hash": "6c4ffbd2914e14e46a312f3d1f080f575937bd190adfe9b973dd1f38e8576512",
-      "path": "/nix/store/8l7989zsdjzm3whkp2cgnmx0hjf7kil5-set-environment"
+      "hash": "e3038ef114d52b82658ff7f10dc42b3ad95a250ca293da63dd1a4e1d21a0c24b",
+      "path": "/nix/store/iyk6wny55w07cdsiwcw66a7z8g7hgnqk-set-environment"
     },
     "etc/shells": {
       "hash": "082e5b0c339b4267879c5b8b363a6e615198165c74ea1c2886f399c2d490b249",
-      "path": "/nix/store/5lh02lgf2r6a0ik4ajzk1m759iaj62v9-etc-shells"
+      "path": "/nix/store/xyqq00arrf859867ajmr15f7j07rsfhn-etc-shells"
     },
     "etc/speech-dispatcher": {
       "hash": "4f91ea2d4a206a32cb40701f9ac5060b601e836dfe4fdc527e2d72072599ff94",
-      "path": "/nix/store/6aqabrmxbp190j615w3plknx9yg2y72r-speech-dispatcher-0.12.1/etc/speech-dispatcher"
+      "path": "/nix/store/15xfqi7mxi9bwqw8qzxjfvwakxz84pp6-speech-dispatcher-0.12.1/etc/speech-dispatcher"
     },
     "etc/ssh/ssh_config": {
       "hash": "edc20a8e5411bb7e9e8862342b2be79b4b8e56211d2788ff5eb742f5c8668888",
-      "path": "/nix/store/8h9wpb163rq3j2cdkm4zvnh3b6vhd3z4-etc-ssh-ssh_config"
+      "path": "/nix/store/x6kb9i3p1ripd64mnf1mx5i9h4qfg2pf-etc-ssh-ssh_config"
     },
     "etc/ssh/ssh_known_hosts": {
       "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "path": "/nix/store/z4q2f396fsrlih6888hrpv344sh1hlc8-etc-ssh-ssh_known_hosts"
+      "path": "/nix/store/1nhk4qir25l1j7mix72203g7h4bd5jv0-etc-ssh-ssh_known_hosts"
     },
     "etc/ssl/certs/ca-bundle.crt": {
       "hash": "514189fbc3a9db5340d1e18b6bf07a07fc8e1f380fdf00a0868ec953cfcd9e6c",
-      "path": "/nix/store/0f1hp2gikbxmbasais78ny5icxh95c1h-nss-cacert-3.131.1/etc/ssl/certs/ca-bundle.crt"
+      "path": "/nix/store/35yx26nf0rz32my5qbw8wv89c1z5p5q1-nss-cacert-3.131.1/etc/ssl/certs/ca-bundle.crt"
     },
     "etc/ssl/certs/ca-certificates.crt": {
       "hash": "514189fbc3a9db5340d1e18b6bf07a07fc8e1f380fdf00a0868ec953cfcd9e6c",
-      "path": "/nix/store/0f1hp2gikbxmbasais78ny5icxh95c1h-nss-cacert-3.131.1/etc/ssl/certs/ca-bundle.crt"
+      "path": "/nix/store/35yx26nf0rz32my5qbw8wv89c1z5p5q1-nss-cacert-3.131.1/etc/ssl/certs/ca-bundle.crt"
     },
     "etc/ssl/trust-source": {
       "hash": "c2b80d0fc0e353b96903cd25c5719d40499e0e46e402f1e1756ac9612effdd46",
-      "path": "/nix/store/6100r3h3q3j4lj0qb9brrvm46l4sw6b2-nss-cacert-3.131.1-p11kit/etc/ssl/trust-source"
+      "path": "/nix/store/rw0sp1lzqc7xlg9liyfj4gwkj24n0m05-nss-cacert-3.131.1-p11kit/etc/ssl/trust-source"
     },
     "etc/sudoers": {
       "hash": "e0f9a5a17f448d446b13bf106466b5bbc474e6ee02366d1a9510df337257a214",
-      "path": "/nix/store/gkjsg83p5gkqi854jld1mqjdaqspvhl5-sudoers"
+      "path": "/nix/store/mjjl1sxm6z6ny0arla4dq5nfqdj4a4b1-sudoers"
     },
     "etc/sudoers.gid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/sudoers.gid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/sudoers.gid"
     },
     "etc/sudoers.mode": {
       "hash": "e161a1ebe7a3b98a2b4f0fcd8508997711336068a4b179c5f288943b5ab30a97",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/sudoers.mode"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/sudoers.mode"
     },
     "etc/sudoers.uid": {
       "hash": "bfccdd6c5c2faa710a992013eb60ebc3159d693e638b8215aaf74602a09fd058",
-      "path": "/nix/store/93b7hhqh5kv2jw0ig2yw3aqrci419kr7-etc/etc/sudoers.uid"
+      "path": "/nix/store/civsbhycm9mms0nzc7wnc6dvfdgd3hlc-etc/etc/sudoers.uid"
     },
     "etc/sysctl.d/50-coredump.conf": {
       "hash": "0e870a9367cdf90fe1b00e0d93ae12b18ac2cc1f527c089c146fec66345a4eab",
-      "path": "/nix/store/90xip1i8jmagj451xwfl5nasn0n5zx42-50-coredump.conf"
+      "path": "/nix/store/jkfgbfbhzic5dw1q4pybk53kpc7wl5c8-50-coredump.conf"
     },
     "etc/sysctl.d/50-default.conf": {
       "hash": "5f836b672f2e83426b0fb2379379c454886d7b66865771a9d25707ed96fcc64f",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/sysctl.d/50-default.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/sysctl.d/50-default.conf"
     },
     "etc/sysctl.d/55-nixos-aslr-entropy.conf": {
       "hash": "fb3cadf6a7f2716555ff9e87a39e2df786c6da0494349ddf485d07c5dc720e36",
-      "path": "/nix/store/9da0kw3g8z0jglb4zx3qmj7ixfzkddqs-55-nixos-aslr-entropy.conf"
+      "path": "/nix/store/95lpxvbzx4rw27815yv791vn4wm4h951-55-nixos-aslr-entropy.conf"
     },
     "etc/sysctl.d/60-nixos.conf": {
       "hash": "90eb2b2109d46916ecf5685d9e8a85e21975703cb7d5b8e505a063be4d4a8a23",
-      "path": "/nix/store/v9pbh5k23xv3h4yg95bhq2d47lbcf2jn-etc-sysctl.d-60-nixos.conf"
+      "path": "/nix/store/jpbisy0myczyffpn1s0606d8qzsrlxb1-etc-sysctl.d-60-nixos.conf"
     },
     "etc/systemd/coredump.conf": {
       "hash": "9b374a7e9508dcca79619d219e87d03436eb322f7d525da7a0dd1b08abad3759",
-      "path": "/nix/store/zg4y865syvvm7yda6cnfl5jv41l15dbh-etc-systemd-coredump.conf"
+      "path": "/nix/store/pdi7264smxpdg1izy82i24gqislqizqi-etc-systemd-coredump.conf"
     },
     "etc/systemd/generator-environment.json": {
       "hash": "525329de213e320ec8bce430569c50650dd87e323bc53a1dff2ecad0c55fa372",
-      "path": "/nix/store/ia5bqrm24l4nh81ff0xm2p7dhfjiz5ld-systemd-generator-environment.json"
+      "path": "/nix/store/rygggzyivhdnpj84n0da2k89qpw97mnv-systemd-generator-environment.json"
     },
     "etc/systemd/journald.conf": {
       "hash": "ccd03c6967f3823ec6984cde65474e6d0a43a9ca08b4dc0518fa283392d0d3c4",
-      "path": "/nix/store/m67l6j4bc2jvl4ybk4hfidag7gb43j86-etc-systemd-journald.conf"
+      "path": "/nix/store/kyvyqk41wswy2kv4a5h7gz5d5azk1ndb-etc-systemd-journald.conf"
     },
     "etc/systemd/logind.conf": {
       "hash": "0f8937f5f92bfd18828bfc717b74d9279ebbab92ae8c4d295889d74ddc698c87",
-      "path": "/nix/store/mk7mckng9xrs3gdn3i031dnvp2m5pbmz-etc-systemd-logind.conf"
+      "path": "/nix/store/yj40h7vn0gcd94gkf4dpblbp0widmgbk-etc-systemd-logind.conf"
     },
     "etc/systemd/oomd.conf": {
       "hash": "c2c54a7a365d70583a1479d0920b5b101901d11b7084e87ce7dc668dbb6df1de",
-      "path": "/nix/store/p8g3qgg0y9mm77770dh8476xgd16vv9p-etc-systemd-oomd.conf"
+      "path": "/nix/store/n003r1xj9qh0z4bv15cf013m89v0js5w-etc-systemd-oomd.conf"
     },
     "etc/systemd/sleep.conf": {
       "hash": "ab9c1e07f6bc622106840f03313bd0fef6f9a879404a5892bd518eed97ea5e9d",
-      "path": "/nix/store/2npp3j390hqyvq2gn2gacmicml55p4cb-etc-systemd-sleep.conf"
+      "path": "/nix/store/qhgxvqa49122vc1jr66flpmlj6lgq9kn-etc-systemd-sleep.conf"
     },
     "etc/systemd/system": {
-      "hash": "f68621b9823e1f58488e3c801a03368ce531efa5bdd0a1d7fed82510418615a0",
-      "path": "/nix/store/b8isvka3giz6h2p1p84c5q5bqhv5akxr-system-units"
+      "hash": "4c6c7b71aef5da38fec620f2b0504a07b4948b13d62f065079e6173fc3def216",
+      "path": "/nix/store/8jf32fiyvcbxld2ql253xld06a41ndiv-system-units"
     },
     "etc/systemd/system-environment-generators/env-generator": {
-      "hash": "1e7455865b7f9ab954041d9007ed09d10c7dcdc3d53487d4005a2bc25221ffc7",
-      "path": "/nix/store/dyqjnk69wrac914sz4ffkh1h3h3622xr-nixos-init-0.1.0/bin/nixos-init"
+      "hash": "61dc10457dc4ed2cd75ba594553a4b4c600fc64d3200fc16272c984d0d7a523d",
+      "path": "/nix/store/ly0pvw1fmmbiz28q1c47cgk8c2jn2pz0-nixos-init-0.1.0/bin/nixos-init"
     },
     "etc/systemd/system-generators": {
       "hash": "55eac9de81df2264a713478676bb4deb863cd6b92a4bccdd41cde1448cf12385",
-      "path": "/nix/store/bcvxjml2181mw2ys8ils9rn88ccb6k48-system-generators"
+      "path": "/nix/store/0x6n66k0h7q235yx81fpd3b7mm63lwrg-system-generators"
     },
     "etc/systemd/system-preset/00-nixos.preset": {
       "hash": "6843d5d0e34a79a3a8125ef506800888a8b6cde8c934a60f1c04f250ba9a2a6f",
-      "path": "/nix/store/329hpppqmnsjmcg788ga38g6wpcdjhx5-etc-systemd-system-preset-00-nixos.preset"
+      "path": "/nix/store/fmfqyz2myprk2agzjv1c17wgwbk3jmj7-etc-systemd-system-preset-00-nixos.preset"
     },
     "etc/systemd/system-shutdown": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/ss7nn3g0zc0dxclhgh61bzmvw12jvqwp-system-shutdown"
+      "path": "/nix/store/89cbv8jdga8w4jksd5kcqcmjjrkd84xg-system-shutdown"
     },
     "etc/systemd/system.conf": {
       "hash": "abc72978cd61255e939ee5868ecaca00e1d7437ef6c159bb87662553943077b3",
-      "path": "/nix/store/5bls745sqykazqg8vxc1hw0q3rmzr6g3-etc-systemd-system.conf"
+      "path": "/nix/store/raq4fbsxyp1jpp5bj76kpxfpqdw80q5w-etc-systemd-system.conf"
     },
     "etc/systemd/timesyncd.conf": {
       "hash": "f6bf15926eaf3b6004434b3dbb2093471d4dc4a928db5f27cf1ca20280f8deb6",
-      "path": "/nix/store/fbwgaga0fcbq41j7d9mdgr63i214b2f9-etc-systemd-timesyncd.conf"
+      "path": "/nix/store/1m6nxcdz4gvlm4ciyf2nfxz5z82fy2hp-etc-systemd-timesyncd.conf"
     },
     "etc/systemd/user": {
-      "hash": "4cd4804e82eea134f0de0188f8466f0cf851cba7ebabdf48d8948bc47bf5d3d5",
-      "path": "/nix/store/mm774f2zl62i6lidwb7xin9vxqig22h7-user-units"
+      "hash": "956bdfa7df0123193e882f9051c5e0321d2a2a86bb2ba68dccc2fd2a0068df4f",
+      "path": "/nix/store/h580rw1m88lx3vb084c2l44qrfr1gbm7-user-units"
     },
     "etc/systemd/user-generators": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/v8yy3wi59fv2bwly8lq2sdym9d6l460i-user-generators"
+      "path": "/nix/store/g9ss2ha4zla17b1hrh22pgrr35wd9kzl-user-generators"
     },
     "etc/systemd/user-preset/00-nixos.preset": {
       "hash": "6843d5d0e34a79a3a8125ef506800888a8b6cde8c934a60f1c04f250ba9a2a6f",
-      "path": "/nix/store/92lyfw4n62iccnnhv09a0y7qdqjxv7p2-etc-systemd-user-preset-00-nixos.preset"
+      "path": "/nix/store/b6bbwkjdc8qqi3pv5fd5wxc1paz9xv0b-etc-systemd-user-preset-00-nixos.preset"
     },
     "etc/systemd/user.conf": {
       "hash": "93d9148a9b15a78050b5b5fb1a14706ff6d9f0a333e192696f2054ff60a1694d",
-      "path": "/nix/store/4qi8mj5vh53n1ycxscmk5agwzna067nl-etc-systemd-user.conf"
+      "path": "/nix/store/wx9bqw4hhfp1hw1pgh43i20fzmp0lg3y-etc-systemd-user.conf"
     },
     "etc/terminfo": {
       "hash": "023b3cb6d89ff29c9fd716da264b82656989e4e084340db60eb742fd3771ee96",
-      "path": "/nix/store/vkj1v83ygd4ymacljngnnavgas0wha75-system-path/share/terminfo"
+      "path": "/nix/store/93nq0mk6gnpxljf2qv32pkxrg34kzk36-system-path/share/terminfo"
     },
     "etc/tlp.conf": {
-      "hash": "1be15ae7c8d093027e2b54350e61235b58e0020a10f329b6c3186188cfd6c633",
-      "path": "/nix/store/1h5h2az5x9vkdnixsnzg5krki5hmsk2h-etc-tlp.conf"
+      "hash": "b9d795d66799321190861809a54d907bee6192599a3d1b1e4bcd27511d1526ed",
+      "path": "/nix/store/f9zvh0nydc115fjz9v4k7jz2pi9abyig-etc-tlp.conf"
     },
     "etc/tmpfiles.d/00-nixos.conf": {
       "hash": "4734eac8c99f89d0c0ddb481b7b6a1bffc378f1a3710ae8d61db1e73c5d45dd0",
-      "path": "/nix/store/ngffsza2x2za77ljglgjjf7mgj9d7rff-nixos-tmpfiles.d/lib/tmpfiles.d/00-nixos.conf"
+      "path": "/nix/store/lgkdhqajqc2b1b5wyj5pgrs0w9ggrz7g-nixos-tmpfiles.d/lib/tmpfiles.d/00-nixos.conf"
     },
     "etc/tmpfiles.d/colord.conf": {
       "hash": "81e06f312b30f164803291d20ff7f13f7bed0b221594ac7048d0bed6fe0223a9",
-      "path": "/nix/store/ccld4j3g3lf216k1qs1ddd7r5jpb4kyn-colord-1.4.8/lib/tmpfiles.d/colord.conf"
+      "path": "/nix/store/bs32imswnxcqg19mzf05kbsjwamdsksf-colord-1.4.8/lib/tmpfiles.d/colord.conf"
     },
     "etc/tmpfiles.d/credstore.conf": {
       "hash": "2bafed09323dcb75c9c59ffd863510c2d05b6939fbcda267a82198875d1b4ddb",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/credstore.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/credstore.conf"
     },
     "etc/tmpfiles.d/graphics-driver.conf": {
       "hash": "686ab3250f557135f9055edbe1a5e3222bc58577bdb6af54dff66fc8b2ed50b6",
-      "path": "/nix/store/qf8x08nl1gkrldq5lxcyyx833f1jkq3x-graphics-driver.conf/lib/tmpfiles.d/graphics-driver.conf"
+      "path": "/nix/store/l0fb2vp06y6a0mq6449ml11n1pf6l36b-graphics-driver.conf/lib/tmpfiles.d/graphics-driver.conf"
     },
     "etc/tmpfiles.d/home.conf": {
       "hash": "fcc7434662a40ed081eec2c608dd1a3ac8c909440359a7890c08175fb685ff68",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/home.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/home.conf"
     },
     "etc/tmpfiles.d/journal-nocow.conf": {
       "hash": "b0cfe7fb70a62747fd4002a8c5945f7b2a1784a7b482e65da6512987d0ba307d",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/journal-nocow.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/journal-nocow.conf"
     },
     "etc/tmpfiles.d/lastlog2-tmpfiles.conf": {
       "hash": "465d9c226ada2d203a63f9a8e12882fbeac5301e4479b04b1d3617075d7ea3ae",
-      "path": "/nix/store/q7mz5m0v26r9d7r8igq1zwg6hbk7jqd7-util-linux-2.42.4-lastlog/lib/tmpfiles.d/lastlog2-tmpfiles.conf"
+      "path": "/nix/store/38mvdxs43wavigjl780jhb9s098yx7dl-util-linux-2.42.4-lastlog/lib/tmpfiles.d/lastlog2-tmpfiles.conf"
     },
     "etc/tmpfiles.d/lvm2.conf": {
       "hash": "670a21702d32d3a14a15494d8419aea5f2de9ca058ba9da46dd951492cf18411",
-      "path": "/nix/store/xrhr9l3gihgy4f5571h745k54h9sm3m7-lvm2-2.03.41/lib/tmpfiles.d/lvm2.conf"
+      "path": "/nix/store/0flhbqwxjacq481wwbh0z4vz0fbx0amk-lvm2-2.03.41/lib/tmpfiles.d/lvm2.conf"
     },
     "etc/tmpfiles.d/networkmanager.conf": {
       "hash": "1f1239683ee2bab95e96ec4a170860f7d5548bfe665b2d955508ad9389371d7f",
-      "path": "/nix/store/5njl4xm656rivlz1p0sc6fcyiyxxmsls-networkmanager.conf/lib/tmpfiles.d/networkmanager.conf"
+      "path": "/nix/store/zqcjbfhhp2jrz3p9vvwj29gw3aj6rzki-networkmanager.conf/lib/tmpfiles.d/networkmanager.conf"
     },
     "etc/tmpfiles.d/nix-daemon.conf": {
       "hash": "c300b4d3ed80f927cc5ab28eb5cb42aa9e023133f7d91d42d982a3317d0808ac",
-      "path": "/nix/store/41wgjirbfcpsh6szjqiwjgqgqmn4j950-nix-2.35.6/lib/tmpfiles.d/nix-daemon.conf"
+      "path": "/nix/store/7dzdzl1v3gwdlf0dlyrw5fqpk97j1rjl-nix-2.35.6+1/lib/tmpfiles.d/nix-daemon.conf"
     },
     "etc/tmpfiles.d/portables.conf": {
       "hash": "00c398c1f82a0908f1cb45ce482dafcd99c2287a9432acdb385cc9d9a27cdd43",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/portables.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/portables.conf"
     },
     "etc/tmpfiles.d/static-nodes-permissions.conf": {
       "hash": "a7c394eee2a442337d71cedf426d789daebf73879ebe1a8037be2651a5e270b2",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/static-nodes-permissions.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/static-nodes-permissions.conf"
     },
     "etc/tmpfiles.d/systemd-nologin.conf": {
       "hash": "b97c3f92a569dd84957eb263f3438cc7d98ea2a4ffe5f5e9d090c04d14b725b9",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/systemd-nologin.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/systemd-nologin.conf"
     },
     "etc/tmpfiles.d/systemd-nspawn.conf": {
       "hash": "29464830fe7050c98670a1560d76df2672ea1792e5d4ba00d13e16a15801808c",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/systemd-nspawn.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/systemd-nspawn.conf"
     },
     "etc/tmpfiles.d/systemd-tmp.conf": {
       "hash": "224e8d4145ed4a049d7a0ffb7c7d20f5278c60f08eff6369f4e82f2397abc2bc",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/systemd-tmp.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/systemd-tmp.conf"
     },
     "etc/tmpfiles.d/systemd.conf": {
       "hash": "9e771fbdd34ad0fe33367b727bea8d43c3aa5aad2d8cfdf569ae3e7b69983469",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/systemd.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/systemd.conf"
     },
     "etc/tmpfiles.d/tmp.conf": {
       "hash": "a1dae3c409fab42c6e48d93ad36364cd6b35ac4705488f1e91b8593ef41ea931",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/tmp.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/tmp.conf"
     },
     "etc/tmpfiles.d/var.conf": {
       "hash": "138662fd2276f09362f4da672f7a33cbc92b6d100e3ba7a753c66c871526d6a5",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/var.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/var.conf"
     },
     "etc/tmpfiles.d/x11.conf": {
       "hash": "12f002545e3d091184e05d360faaef938eceb8b4843ddb2ea1aeda0a9bd8da36",
-      "path": "/nix/store/n33w496givjhnhbz9k4175n2cj6sqwaq-systemd-262.2/example/tmpfiles.d/x11.conf"
+      "path": "/nix/store/rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2/example/tmpfiles.d/x11.conf"
     },
     "etc/udev/hwdb.bin": {
       "hash": "eec780a94a342d6a0c10452815bf1366daae1650e491336474dd7a4db3af9c27",
-      "path": "/nix/store/hzjn8ndzyl2xh7q5jf1msjqvklvf1ksf-hwdb.bin"
+      "path": "/nix/store/wxnyar04b55va2s24sh4vbhj9idhsivv-hwdb.bin"
     },
     "etc/udev/rules.d": {
-      "hash": "571b29ebc704b331d4b5f877141d88373c6b7388b6d8efb801021ffc8a4ccbc8",
-      "path": "/nix/store/4acjxqirg8xig0mcjhz97c8ldra8alf7-udev-rules"
+      "hash": "ea0adc0f77df54e5c7bbfce9534ae447c332ab19fe0789dbf3eb72e7294d0512",
+      "path": "/nix/store/4wyab52zjhvzkvj3k68f1rgmd1s4xgkz-udev-rules"
     },
     "etc/udisks2/udisks2.conf": {
       "hash": "9a2e1e2139fcbd64590cae78b053697a8cf2bcc7c85c45e64b094151d3b41c44",
-      "path": "/nix/store/kcg14qh70sxkw7dp6sxk8nhyl51kp2xw-udisks2.conf"
+      "path": "/nix/store/zzlqnmxw859hcxwrw5jvpajiasf4hzvx-udisks2.conf"
     },
     "etc/vconsole.conf": {
       "hash": "bb0a30962efaa6b21c8fefffaf55b43f28363f5544edfbb96014884deb870093",
-      "path": "/nix/store/cbqxivy96dbgi4132jv3wshq9lm4dhi4-vconsole.conf"
+      "path": "/nix/store/i9iax3hdclmmgwnm4aqbn8399cvy8789-vconsole.conf"
     },
     "etc/wpa_supplicant/nixos.conf": {
       "hash": "6ec1ffc1fe8c77561e4baec49476d549d985132fdffb0eae2bbc809b3e9c70dc",
-      "path": "/nix/store/0l2ms36waxhqa8c23k5j55fxr77jpvdy-etc-wpa_supplicant-nixos.conf"
+      "path": "/nix/store/4y1zip3cx892lak606z6nqdb8jyhriy9-etc-wpa_supplicant-nixos.conf"
+    },
+    "etc/xdg/kdenliverc": {
+      "hash": "29a66adf7a90d4f2c97269eee9d69f08735029671284947a5748a57d800b3b37",
+      "path": "/nix/store/k5bvg69icg9pnwxaiq9pr024n97yc37l-etc-xdg-kdenliverc"
     },
     "etc/zoneinfo": {
       "hash": "b5f7d49e4586943f64511c3f8f2ce6a3acf879f81a3c348948e4b2f1f45effc0",
-      "path": "/nix/store/iwd7kh1qhwy4zchb8bgf8kv1jhhgl62c-tzdata-2026f/share/zoneinfo"
+      "path": "/nix/store/8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f/share/zoneinfo"
     },
     "home:khamui/.cache/.keep": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/lipa2n561mflib944dw7lz8zwldrxafi-hm_homekhamui.cache.keep"
+      "path": "/nix/store/1a2xwd22ak072czpr2pb3b0d90qjms46-hm_homekhamui.cache.keep"
     },
     "home:khamui/.cache/nix-index/files": {
       "hash": "1f8e18f01a6240102fafee7ef740ebb0c6c43c0a7e26f74e1ac9dc10b34c0354",
@@ -722,111 +726,111 @@
     },
     "home:khamui/.claude/skills/ask-matt": {
       "hash": "ad3d69b3786d68f3cf8c87c9d423168a7dc75740e8464df353718b175f237163",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/ask-matt"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/ask-matt"
     },
     "home:khamui/.claude/skills/code-review": {
       "hash": "cd7e28b7ffbe7c0d0339b78d387de6b0166012c41acf22f8027865f831aec2d3",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/code-review"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/code-review"
     },
     "home:khamui/.claude/skills/codebase-design": {
       "hash": "a43bea9be063883436e55fa4162e3bc28f1874f268e4d80f9e40d07742fae8cf",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/codebase-design"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/codebase-design"
     },
     "home:khamui/.claude/skills/diagnosing-bugs": {
       "hash": "af6d6b1ded402a9f7e969dc4e5667e6cd4c41add0fcc2ae89245038af50a0403",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/diagnosing-bugs"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/diagnosing-bugs"
     },
     "home:khamui/.claude/skills/domain-modeling": {
-      "hash": "254b71030b574ec005efccdb6d579b44e064958227a4dd5f09e9cdbdee577361",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/domain-modeling"
+      "hash": "6adad9b3a06ecbf3ba4028d60b1e5495785bbc29b47e237dbd1124b5b22e4267",
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/domain-modeling"
     },
     "home:khamui/.claude/skills/grill-me": {
       "hash": "df1006632144f4ac0467e38082049d752c9e906e1464c6337ee4238f3bbb97a3",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/grill-me"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/productivity/grill-me"
     },
     "home:khamui/.claude/skills/grill-with-docs": {
       "hash": "1ab98795541f76bea1cb8f2ada006d670f8f65bef646ede8103828460b33e2d7",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/grill-with-docs"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/grill-with-docs"
     },
     "home:khamui/.claude/skills/grilling": {
       "hash": "b6b16f83e9cdd2ed24d51275bdf444013c9c25e0c237bf4ecd94d87f7cb8bac9",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/grilling"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/productivity/grilling"
     },
     "home:khamui/.claude/skills/handoff": {
       "hash": "fc102f17f46571930f9629381364bf7086a279d338d9d9cb009ea777f7358f32",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/handoff"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/productivity/handoff"
     },
     "home:khamui/.claude/skills/implement": {
       "hash": "43ce4eda79a4bd379104dd09c4acbbb9decea8cc8b8f604dedf7bb89dd964125",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/implement"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/implement"
     },
     "home:khamui/.claude/skills/implement-spec": {
       "hash": "f1e2ee6f4174437f5632865f00020c8b569478e9517f13470c1444788bb27178",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/implement-spec"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/implement-spec"
     },
     "home:khamui/.claude/skills/improve-codebase-architecture": {
       "hash": "b0a30c04f7b6ed7e0b1d7b8f0ab716d9644c4059b45beb525c311757b654acfd",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/improve-codebase-architecture"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/improve-codebase-architecture"
     },
     "home:khamui/.claude/skills/pr": {
       "hash": "1b36b98e586cfc25c3e4461ad69bc7c711db6c302e581f23a47591eede117ba1",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/pr"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/pr"
     },
     "home:khamui/.claude/skills/prototype": {
       "hash": "8ddc144c0dce778516a78f8faf18debfa04ec46ad6b8fdeea12f5663040b152c",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/prototype"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/prototype"
     },
     "home:khamui/.claude/skills/research": {
       "hash": "3d87b48c22ab81ffc0b6f629171c80bf969910bc40cf9e299e2246b4624a15c8",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/research"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/research"
     },
     "home:khamui/.claude/skills/retro": {
       "hash": "c8653bf2613af0eba95c35792582f34f08bd73035bbf45dee1dd8c8400a00096",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/retro"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/retro"
     },
     "home:khamui/.claude/skills/setup-matt-pocock-skills": {
       "hash": "858ea22708be0d5c5367e07a8052598fecb4a05212197a4853f0e7162b751ec5",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/setup-matt-pocock-skills"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/setup-matt-pocock-skills"
     },
     "home:khamui/.claude/skills/tdd": {
       "hash": "8d18d1a8114db082ff4a97706e75062dc7d44ec23d1cb196345ab2f218816d95",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/tdd"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/tdd"
     },
     "home:khamui/.claude/skills/teach": {
       "hash": "1218a67b444604e7fad6857e240f30c079ed127f434074bfcf7125f8a988ac73",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/teach"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/productivity/teach"
     },
     "home:khamui/.claude/skills/to-questionnaire": {
       "hash": "9712438b954b14c22a3f23157036ab27bfc45d3185291b2ed04f9a27b55bdddd",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/to-questionnaire"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/productivity/to-questionnaire"
     },
     "home:khamui/.claude/skills/to-spec": {
       "hash": "eeeef420c70e2b87278cc122a40f371c2de48355e1c3e22a6b383d7046189ddb",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/to-spec"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/to-spec"
     },
     "home:khamui/.claude/skills/to-tickets": {
       "hash": "479f5f1bd3a8bfa66bd4af961318aee92f2d9bca1fb4ee28ef4ab6448b5576a2",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/to-tickets"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/to-tickets"
     },
     "home:khamui/.claude/skills/triage": {
       "hash": "9d90d5423462bacc90ab94f6a3392ffe9ee55a1fdbb6bbd57cd4038ce90a3cb3",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/triage"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/triage"
     },
     "home:khamui/.claude/skills/wait-what": {
       "hash": "ea43dcc5315849f792b76ac50fe18d8fcb6cd9ef9b665349f795624de9313ef4",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/wait-what"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/productivity/wait-what"
     },
     "home:khamui/.claude/skills/wayfinder": {
       "hash": "927d12fc0cb436e02289933412e97555c34ad96dfbd3bc20a99894afc5cac330",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/wayfinder"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/wayfinder"
     },
     "home:khamui/.claude/skills/wizard": {
       "hash": "5bc9478c5f7739681cf53e2b432d184b4b7de31d128b42b8212943b8c8868ef5",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/engineering/wizard"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/engineering/wizard"
     },
     "home:khamui/.claude/skills/writing-for-agents": {
       "hash": "46a25be5227616b5839a9c1ae9dffa687f294b933734eba862e783003b44cd50",
-      "path": "/nix/store/gfrs339van327gyhs3gvh2nqlfa12801-source/skills/productivity/writing-for-agents"
+      "path": "/nix/store/3laj76427miwxldv0dk70cw60hjw7fn1-source/skills/productivity/writing-for-agents"
     },
     "home:khamui/.config/alacritty/alacritty.toml": {
       "hash": "b8e981ce9381ee752ac33ef152890bc220b11eb75068bbe97f43ddba2127c26f",
@@ -834,91 +838,91 @@
     },
     "home:khamui/.config/atuin/config.toml": {
       "hash": "92710cc8031c5e9f9c58f83f2187e3d475cfe06688a420bfe4ca540907864340",
-      "path": "/nix/store/f3rgnlni2b0q0nbcdkp393g6aalcahnw-atuin-config"
+      "path": "/nix/store/3v47qk9c5k0s1ny8pmawrkwmmkhrx9ag-atuin-config"
     },
     "home:khamui/.config/autostart/dev-session.desktop": {
       "hash": "3a534eb05532b02a4fb6851e2a1a3720ec96852f5c6e98dc20f58bea8813688a",
-      "path": "/nix/store/na8bq4x4frd7a8h7wj5h7m559rysgx5k-hm_autostartdevsession.desktop"
+      "path": "/nix/store/2q76xy7y3ygqhmk4d5f91ibz447wc1zc-hm_autostartdevsession.desktop"
     },
     "home:khamui/.config/autostart/rofi-keybinding.desktop": {
       "hash": "d48bea66ea88ae7cf807635954dff572137be32d9ddc0fd4fcf3c63bc900e888",
-      "path": "/nix/store/ppyacj799skz28vqkhk1yvngj00b2wi8-hm_autostartrofikeybinding.desktop"
+      "path": "/nix/store/5xciahcyjw6n0bz5np099ax5h9hycm0g-hm_autostartrofikeybinding.desktop"
     },
     "home:khamui/.config/autostart/tip-keybinding.desktop": {
       "hash": "98a11f6868aa419845ca1265040ba462b1ad0c18c9df4a49093d4a9aebbca604",
-      "path": "/nix/store/76x7dnbgqv4q07wydr21h83j1psfbid2-hm_autostarttipkeybinding.desktop"
+      "path": "/nix/store/4yzbsllbscws4c2yn475zszi6xmb2wn8-hm_autostarttipkeybinding.desktop"
     },
     "home:khamui/.config/direnv/direnv.toml": {
       "hash": "0df9e0134056e259e45dae7cffbe6be21e2af4a9bea87178497bcd0d84cd9e2a",
-      "path": "/nix/store/6ba8myaaimadb3qj71zgwdzigqy5q31p-direnv-config"
+      "path": "/nix/store/skkw0idjwvix2ixw3klgj5bapm23dvdj-direnv-config"
     },
     "home:khamui/.config/direnv/lib/hm-nix-direnv.sh": {
-      "hash": "b5d1bd8cefb9cbad5b77b822bf29d2513ee59a54c23f4f78380a3317b77ee756",
-      "path": "/nix/store/dxapnyk2j555prw01i0yq3y2z5wak8xv-nix-direnv-3.2.0/share/nix-direnv/direnvrc"
+      "hash": "12ea08f1e044703774929093648b13bcdf2eb0bb33678b01ed39eb93238082e8",
+      "path": "/nix/store/v88wrxk5mjnnma64y2dvx74ixkcy5mad-nix-direnv-4.0.0/share/nix-direnv/direnvrc"
     },
     "home:khamui/.config/environment.d/10-home-manager.conf": {
-      "hash": "26b98436e3ca09f64582b365eccb2c86dec00f8b9d5887a4f22ce87c803b3f16",
-      "path": "/nix/store/54jjfkmr9pcqczcrvz54qn3pyc4053g8-hm_environment.d10homemanager.conf"
+      "hash": "a98c630614736c70dcfee6b87d1066eaa2e813b8d00d71e2b5990eb0c0159c85",
+      "path": "/nix/store/grvb7d8bqx7nz0ivdylcmd06q5iwqymh-hm_environment.d10homemanager.conf"
     },
     "home:khamui/.config/fontconfig/conf.d/10-hm-fonts.conf": {
       "hash": "e55eac5b39861dedb552f70dedd224447d35ced3a34aa34a24862ecd765b2670",
-      "path": "/nix/store/p4r857vds7z4xvrbd8nz2wm23szxbdh0-hm_hmfontconfigfonts.xml"
+      "path": "/nix/store/cn20v1qdblxaww429zyd2kcbap5ify4q-hm_hmfontconfigfonts.xml"
     },
     "home:khamui/.config/fontconfig/conf.d/52-hm-default-fonts.conf": {
       "hash": "a5ab2d02531cddb25b1a6734d49aa412cad789955772c2f3300aca55023e5cae",
-      "path": "/nix/store/h780qkrdv75hbs3idfrkh17rpmdg03s2-hm_hmfontconfigdefaultfonts.xml"
+      "path": "/nix/store/kn5ii7chnwic6zysvahn8798jrdb8pqn-hm_hmfontconfigdefaultfonts.xml"
     },
     "home:khamui/.config/gh-dash/config.yml": {
       "hash": "8de7d88ad3d279062f781584e8f05e20d4a03017d21f7c5aa15d89931050861c",
-      "path": "/nix/store/pb7d6sj259m6r3xbn15q0g6bhybg9biy-gh-dash-config.yml"
+      "path": "/nix/store/d4841mq4013kqx5wd4j50gx61nnfsjwb-gh-dash-config.yml"
     },
     "home:khamui/.config/gh/config.yml": {
       "hash": "961082b363240ce0ffcc2fbf46bc1085a42d481df575d0eee7cec5a820815d8e",
-      "path": "/nix/store/5h5sfwm3ldzihlkcm59ix8j6yir23z8w-gh-config.yml"
+      "path": "/nix/store/8p86fjnhxm8gfcj2jzidl9v2vdr0f53z-gh-config.yml"
     },
     "home:khamui/.config/git/config": {
-      "hash": "e946bb1898375e41d2974d62e5f0af8716633d4c8129941f976a7b4fc085ce1a",
-      "path": "/nix/store/k2m6wiag02w4rrjvyvkjqaksjx6wh8q7-hm_gitconfig"
+      "hash": "af46f2e1398b94f9da9c17b5aba0cda666902046de849fda2c743517d0b9bed2",
+      "path": "/nix/store/8qm3pfzh211w449nzid4r4cwpl7nylls-hm_gitconfig"
     },
     "home:khamui/.config/rofi/config.rasi": {
       "hash": "1f1ab44d3cf27f9e911b52864ccc4d8dfd0072ca665b9d774a81a5e9d6c2ddff",
-      "path": "/nix/store/sadp6yjp278x4621apgbpf25hm26j29p-hm_homekhamui.configroficonfig.rasi"
+      "path": "/nix/store/0rdc7q3f653j6qbgcarqxy6qi8d7vqaq-hm_homekhamui.configroficonfig.rasi"
     },
     "home:khamui/.config/starship.toml": {
       "hash": "edef5b98b91fdfb632063a514c67101bcbf079be725b3353606e8c758da43e3a",
-      "path": "/nix/store/qxfh7nbajhr0rrk2cnf3qvcdjvhcznsg-starship-config"
+      "path": "/nix/store/vkghm5hbd12nkc3ihvqzdx9xv4s08gf1-starship-config"
     },
     "home:khamui/.config/systemd/user/tray.target": {
       "hash": "e53a0b4466297830025a9884f0da068a6b7f91e81edf9967eb5524ac4aa5d983",
-      "path": "/nix/store/ynnbkv9zbx888xxb541b59apmryyknni-tray.target/tray.target"
+      "path": "/nix/store/r0rvx7kxb3vkjsd3kbj6jhpj8853354g-tray.target/tray.target"
     },
     "home:khamui/.config/tmux/tmux.conf": {
-      "hash": "89547fbc096fef0e88344378aab6edfb23a5b4b08706be3462fab3c71876afd8",
-      "path": "/nix/store/m4qah9n595vlgan01w2vdh5rlxqxn0qi-hm_tmuxtmux.conf"
+      "hash": "7b020bac8ac3bd5bbd21606816e54ad94d0fb8167029dd8841b089177772f3a3",
+      "path": "/nix/store/z7gxwxmkwb743apid98zry9f98g2qs7n-hm_tmuxtmux.conf"
     },
     "home:khamui/.local/share/gh/extensions": {
-      "hash": "2dacdb999f743e99c65fb3bcb87ede37726bcb10e0dd2ab3b1bbba2c68b30592",
-      "path": "/nix/store/mlccd1214h9wz3fvv24z9fxmy9hqk17g-gh-extensions"
+      "hash": "0c5b918e7b5fe18016c1985cdc0ac144f68cd611fc2e8b3b9773a3546b5f746b",
+      "path": "/nix/store/l1vmgcmpbkbgwgpmv7hxhkhjnra66a4m-gh-extensions"
     },
     "home:khamui/.local/state/.keep": {
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "path": "/nix/store/lympb6qgxvbh99acyc0yib288p8af8b4-hm_homekhamui.localstate.keep"
+      "path": "/nix/store/9m5gjpmkrvr6r26g88n7c0xrbby9qcwb-hm_homekhamui.localstate.keep"
     },
     "home:khamui/.ssh/config": {
       "hash": "a48530e4bebdbeba6445db1158166c02e51d8206913f6764b80c1586e6c4c24e",
-      "path": "/nix/store/xbhz35x2ynp9ahlji6cy9jc6y16c8q0j-hm_.sshconfig"
+      "path": "/nix/store/5a9fa6zczrx8p5pasjh3r3iqnfrghjqx-hm_.sshconfig"
     },
     "home:khamui/.zprofile": {
       "hash": "6cc57e63eac6be1a09d69a7738eba8ddf3bfdfd0269f927c391f040dee2de873",
-      "path": "/nix/store/hypk62m3am9y42a6vnhks6xwbfi5ssbn-hm_..zprofile"
+      "path": "/nix/store/fig58l6cbkgjig1k1j7g556zlkd27z42-hm_..zprofile"
     },
     "home:khamui/.zshenv": {
       "hash": "b9708c2bd85b790aba491d92a1c22246c454f1755d96d29f26263b31a13696b2",
-      "path": "/nix/store/8w439haxspzmq8zqd7isgr31d7dw1qd8-hm_..zshenv"
+      "path": "/nix/store/79lfkn9a6463ai31ynljflk25hq4faf5-hm_..zshenv"
     },
     "home:khamui/.zshrc": {
-      "hash": "d8ad835e5cb0aa735f5ac3a218029c536d4e75c8e21e967fba0d583f7b02288c",
-      "path": "/nix/store/vpvgb5bcsy42a37xnlc9zn8arq2mhmdd-hm_..zshrc"
+      "hash": "1416f16eb3b1d6a49f9b9e784ce71b4a3b22f58b2f8eb7f57d49a40fb4dc8f32",
+      "path": "/nix/store/2gg84c32rdfxa60p30y4f1h260mzcwnj-hm_..zshrc"
     }
   },
   "tier": "T1"

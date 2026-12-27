@@ -10,7 +10,7 @@
       "Xorg": "xorg-server-21.1.25",
       "Xvfb": "xorg-server-21.1.25",
       "[": "coreutils-full-9.12",
-      "accessdb": "man-db-2.13.1",
+      "accessdb": "man-db-2.13.3",
       "aconnect": "alsa-utils-1.2.16",
       "addpart": "util-linux-2.42.4-bin",
       "advtest": "bluez-5.87",
@@ -30,7 +30,7 @@
       "aplay": "alsa-utils-1.2.16",
       "aplaymidi": "alsa-utils-1.2.16",
       "aplaymidi2": "alsa-utils-1.2.16",
-      "apropos": "man-db-2.13.1",
+      "apropos": "man-db-2.13.3",
       "arch": "coreutils-full-9.12",
       "arecord": "alsa-utils-1.2.16",
       "arecordmidi": "alsa-utils-1.2.16",
@@ -50,7 +50,7 @@
       "attr": "attr-2.6.0-bin",
       "avinfo": "bluez-5.87",
       "avtest": "bluez-5.87",
-      "awk": "gawk-5.4.1",
+      "awk": "gawk-5.4.2",
       "axfer": "alsa-utils-1.2.16",
       "b2sum": "coreutils-full-9.12",
       "badblocks": "e2fsprogs-1.47.4-bin",
@@ -109,12 +109,12 @@
       "bzless": "bzip2-1.0.8-bin",
       "bzmore": "bzip2-1.0.8-bin",
       "cal": "util-linux-2.42.4-bin",
-      "cancel": "cups-2.4.20",
+      "cancel": "cups-2.4.21",
       "capsh": "libcap-2.78",
       "captoinfo": "ncurses-6.6",
       "captree": "libcap-2.78",
       "cat": "coreutils-full-9.12",
-      "catman": "man-db-2.13.1",
+      "catman": "man-db-2.13.3",
       "cd-create-profile": "colord-1.4.8",
       "cd-fix-profile": "colord-1.4.8",
       "cd-iccdump": "colord-1.4.8",
@@ -140,7 +140,7 @@
       "chvt": "kbd-2.9.0",
       "ciptool": "bluez-5.87",
       "cksum": "coreutils-full-9.12",
-      "claude": "claude-code-2.1.347",
+      "claude": "claude-code-2.1.358",
       "clear": "ncurses-6.6",
       "clockdiff": "iputils-20250605",
       "clrunimap": "kbd-2.9.0",
@@ -164,29 +164,29 @@
       "csplit": "coreutils-full-9.12",
       "ctrlaltdel": "util-linux-2.42.4-bin",
       "ctstat": "iproute2-7.3.0",
-      "cupsaccept": "cups-2.4.20",
-      "cupsctl": "cups-2.4.20",
-      "cupsd": "cups-2.4.20",
-      "cupsdisable": "cups-2.4.20",
-      "cupsenable": "cups-2.4.20",
-      "cupsfilter": "cups-2.4.20",
-      "cupsreject": "cups-2.4.20",
-      "cupstestppd": "cups-2.4.20",
-      "curl": "curl-8.23.0-bin",
+      "cupsaccept": "cups-2.4.21",
+      "cupsctl": "cups-2.4.21",
+      "cupsd": "cups-2.4.21",
+      "cupsdisable": "cups-2.4.21",
+      "cupsenable": "cups-2.4.21",
+      "cupsfilter": "cups-2.4.21",
+      "cupsreject": "cups-2.4.21",
+      "cupstestppd": "cups-2.4.21",
+      "curl": "curl-8.24.0-bin",
       "cut": "coreutils-full-9.12",
       "cvtsudoers": "sudo-1.9.17p2",
       "date": "coreutils-full-9.12",
       "dbus-broker": "dbus-broker-37",
       "dbus-broker-launch": "dbus-broker-37",
-      "dbus-cleanup-sockets": "dbus-1.16.4",
-      "dbus-daemon": "dbus-1.16.4",
-      "dbus-launch": "dbus-1.16.4-lib",
-      "dbus-monitor": "dbus-1.16.4",
-      "dbus-run-session": "dbus-1.16.4",
-      "dbus-send": "dbus-1.16.4",
-      "dbus-test-tool": "dbus-1.16.4",
-      "dbus-update-activation-environment": "dbus-1.16.4",
-      "dbus-uuidgen": "dbus-1.16.4",
+      "dbus-cleanup-sockets": "dbus-1.16.6",
+      "dbus-daemon": "dbus-1.16.6",
+      "dbus-launch": "dbus-1.16.6-lib",
+      "dbus-monitor": "dbus-1.16.6",
+      "dbus-run-session": "dbus-1.16.6",
+      "dbus-send": "dbus-1.16.6",
+      "dbus-test-tool": "dbus-1.16.6",
+      "dbus-update-activation-environment": "dbus-1.16.6",
+      "dbus-uuidgen": "dbus-1.16.6",
       "dbxtool": "fwupd-2.1.10",
       "dcb": "iproute2-7.3.0",
       "dconf": "dconf-51.0",
@@ -194,7 +194,7 @@
       "deallocvt": "kbd-2.9.0",
       "debugfs": "e2fsprogs-1.47.4-bin",
       "delpart": "util-linux-2.42.4-bin",
-      "depmod": "kmod-31",
+      "depmod": "kmod-34.2",
       "desktop-file-edit": "desktop-file-utils-0.28",
       "desktop-file-install": "desktop-file-utils-0.28",
       "desktop-file-validate": "desktop-file-utils-0.28",
@@ -246,7 +246,7 @@
       "expr": "coreutils-full-9.12",
       "factor": "coreutils-full-9.12",
       "fadvise": "util-linux-2.42.4-bin",
-      "faillock": "linux-pam-1.7.3",
+      "faillock": "linux-pam-1.7.4",
       "faillog": "shadow-4.20.4",
       "fallocate": "util-linux-2.42.4-bin",
       "false": "coreutils-full-9.12",
@@ -268,7 +268,7 @@
       "find": "findutils-4.11.0",
       "findfs": "util-linux-2.42.4-bin",
       "findmnt": "util-linux-2.42.4-bin",
-      "firefox": "firefox-162.0.1",
+      "firefox": "firefox-162.0.2",
       "flake-agent": "flake-agent-0.1.0",
       "flock": "util-linux-2.42.4-bin",
       "fmt": "coreutils-full-9.12",
@@ -295,13 +295,13 @@
       "gapplication": "glib-2.90.1-bin",
       "gatt-service": "bluez-5.87",
       "gatttool": "bluez-5.87",
-      "gawk": "gawk-5.4.1",
+      "gawk": "gawk-5.4.2",
       "gdbus": "glib-2.90.1-bin",
-      "gencat": "glibc-2.44-79-bin",
+      "gencat": "glibc-2.44-94-bin",
       "genl": "iproute2-7.3.0",
       "getcap": "libcap-2.78",
-      "getconf": "glibc-2.44-79-bin",
-      "getent": "glibc-2.44-79-getent",
+      "getconf": "glibc-2.44-94-bin",
+      "getent": "glibc-2.44-94-getent",
       "getfacl": "acl-2.4.0-bin",
       "getfattr": "attr-2.6.0-bin",
       "getino": "util-linux-2.42.4-bin",
@@ -310,7 +310,7 @@
       "getpcaps": "libcap-2.78",
       "getsubids": "shadow-4.20.4",
       "getunimap": "kbd-2.9.0",
-      "gh": "gh-2.107.0",
+      "gh": "gh-2.108.0",
       "gi-compile-repository": "glib-2.90.1-bin",
       "gi-decompile-typelib": "glib-2.90.1-bin",
       "gi-inspect-typelib": "glib-2.90.1-bin",
@@ -331,8 +331,8 @@
       "gnome-keyring": "gnome-keyring-50.0",
       "gnome-keyring-3": "gnome-keyring-50.0",
       "gnome-keyring-daemon": "gnome-keyring-50.0",
-      "google-chrome": "google-chrome-159.0.8154.107",
-      "google-chrome-stable": "google-chrome-159.0.8154.107",
+      "google-chrome": "google-chrome-159.0.8154.112",
+      "google-chrome-stable": "google-chrome-159.0.8154.112",
       "gpasswd": "shadow-4.20.4",
       "grep": "gnugrep-3.12",
       "groupadd": "shadow-4.20.4",
@@ -364,7 +364,7 @@
       "hexdump": "util-linux-2.42.4-bin",
       "hid2hci": "bluez-5.87",
       "homectl": "systemd-262.2",
-      "host": "bind-9.20.31-host",
+      "host": "bind-9.20.32-host",
       "hostid": "coreutils-full-9.12",
       "hostname": "hostname-debian-3.25",
       "hostnamectl": "systemd-262.2",
@@ -374,8 +374,8 @@
       "i386": "util-linux-2.42.4-bin",
       "ibeacon": "bluez-5.87",
       "iceauth": "iceauth-1.0.11",
-      "iconv": "glibc-2.44-79-bin",
-      "iconvconfig": "glibc-2.44-79-bin",
+      "iconv": "glibc-2.44-94-bin",
+      "iconvconfig": "glibc-2.44-94-bin",
       "id": "coreutils-full-9.12",
       "iecset": "alsa-utils-1.2.16",
       "ifstat": "iproute2-7.3.0",
@@ -384,7 +384,7 @@
       "infocmp": "ncurses-6.6",
       "infotocap": "ncurses-6.6",
       "init": "systemd-262.2",
-      "insmod": "kmod-31",
+      "insmod": "kmod-34.2",
       "install": "coreutils-full-9.12",
       "install-info": "texinfo-interactive-7.3",
       "instmodsh": "perl-5.42.3",
@@ -405,9 +405,9 @@
       "ipcmk": "util-linux-2.42.4-bin",
       "ipcrm": "util-linux-2.42.4-bin",
       "ipcs": "util-linux-2.42.4-bin",
-      "ippeveprinter": "cups-2.4.20",
-      "ippfind": "cups-2.4.20",
-      "ipptool": "cups-2.4.20",
+      "ippeveprinter": "cups-2.4.21",
+      "ippfind": "cups-2.4.21",
+      "ipptool": "cups-2.4.21",
       "iptables": "iptables-1.8.13",
       "iptables-apply": "iptables-1.8.13",
       "iptables-legacy": "iptables-1.8.13",
@@ -430,21 +430,23 @@
       "kbd_mode": "kbd-2.9.0",
       "kbdinfo": "kbd-2.9.0",
       "kbdrate": "kbd-2.9.0",
+      "kdenlive": "kdenlive-26.12.0",
+      "kdenlive_render": "kdenlive-26.12.0",
       "kexec": "kexec-tools-2.0.32",
       "kill": "util-linux-2.42.4-bin",
-      "kmod": "kmod-31",
-      "koi8rxterm": "xterm-412",
+      "kmod": "kmod-34.2",
+      "koi8rxterm": "xterm-414",
       "l2ping": "bluez-5.87",
       "l2test": "bluez-5.87",
       "last": "util-linux-2.42.4-bin",
       "lastb": "util-linux-2.42.4-bin",
       "lastlog2": "util-linux-2.42.4-lastlog",
-      "ld.so": "glibc-2.44-79",
+      "ld.so": "glibc-2.44-94",
       "ldattach": "util-linux-2.42.4-bin",
-      "ldconfig": "glibc-2.44-79-bin",
-      "ldd": "glibc-2.44-79-bin",
+      "ldconfig": "glibc-2.44-94-bin",
+      "ldd": "glibc-2.44-94-bin",
       "less": "less-710",
-      "lexgrog": "man-db-2.13.1",
+      "lexgrog": "man-db-2.13.3",
       "libnetcfg": "perl-5.42.3",
       "lightdm": "lightdm-1.33.1",
       "link": "coreutils-full-9.12",
@@ -454,9 +456,9 @@
       "lnstat": "iproute2-7.3.0",
       "loadkeys": "kbd-2.9.0",
       "loadunimap": "kbd-2.9.0",
-      "locale": "glibc-2.44-79-bin",
+      "locale": "glibc-2.44-94-bin",
       "localectl": "systemd-262.2",
-      "localedef": "glibc-2.44-79-bin",
+      "localedef": "glibc-2.44-94-bin",
       "logger": "util-linux-2.42.4-bin",
       "login": "shadow-4.20.4",
       "loginctl": "systemd-262.2",
@@ -464,16 +466,16 @@
       "logsave": "e2fsprogs-1.47.4-bin",
       "look": "util-linux-2.42.4-bin",
       "losetup": "util-linux-2.42.4-bin",
-      "lp": "cups-2.4.20",
-      "lpadmin": "cups-2.4.20",
-      "lpc": "cups-2.4.20",
-      "lpinfo": "cups-2.4.20",
-      "lpmove": "cups-2.4.20",
-      "lpoptions": "cups-2.4.20",
-      "lpq": "cups-2.4.20",
-      "lpr": "cups-2.4.20",
-      "lprm": "cups-2.4.20",
-      "lpstat": "cups-2.4.20",
+      "lp": "cups-2.4.21",
+      "lpadmin": "cups-2.4.21",
+      "lpc": "cups-2.4.21",
+      "lpinfo": "cups-2.4.21",
+      "lpmove": "cups-2.4.21",
+      "lpoptions": "cups-2.4.21",
+      "lpq": "cups-2.4.21",
+      "lpr": "cups-2.4.21",
+      "lprm": "cups-2.4.21",
+      "lpstat": "cups-2.4.21",
       "ls": "coreutils-full-9.12",
       "lsattr": "e2fsprogs-1.47.4-bin",
       "lsblk": "util-linux-2.42.4-bin",
@@ -485,7 +487,7 @@
       "lslocks": "util-linux-2.42.4-bin",
       "lslogins": "util-linux-2.42.4-bin",
       "lsmem": "util-linux-2.42.4-bin",
-      "lsmod": "kmod-31",
+      "lsmod": "kmod-34.2",
       "lsns": "util-linux-2.42.4-bin",
       "lvchange": "lvm2-2.03.41-bin",
       "lvconvert": "lvm2-2.03.41-bin",
@@ -518,12 +520,12 @@
       "lzmore": "xz-5.8.4-bin",
       "machinectl": "systemd-262.2",
       "make-bcache": "bcache-tools-1.1",
-      "makedb": "glibc-2.44-79-bin",
+      "makedb": "glibc-2.44-94-bin",
       "makeinfo": "texinfo-interactive-7.3",
-      "man": "man-db-2.13.1",
-      "man-recode": "man-db-2.13.1",
-      "mandb": "man-db-2.13.1",
-      "manpath": "man-db-2.13.1",
+      "man": "man-db-2.13.3",
+      "man-recode": "man-db-2.13.3",
+      "mandb": "man-db-2.13.3",
+      "manpath": "man-db-2.13.3",
       "mapscrn": "kbd-2.9.0",
       "mattrib": "mtools-4.0.50",
       "mbadblocks": "mtools-4.0.50",
@@ -559,7 +561,7 @@
       "mkfs.minix": "util-linux-2.42.4-bin",
       "mkfs.msdos": "dosfstools-4.2",
       "mkfs.vfat": "dosfstools-4.2",
-      "mkhomedir_helper": "linux-pam-1.7.3",
+      "mkhomedir_helper": "linux-pam-1.7.4",
       "mklost+found": "e2fsprogs-1.47.4-bin",
       "mkmanifest": "mtools-4.0.50",
       "mknod": "coreutils-full-9.12",
@@ -571,8 +573,8 @@
       "mmd": "mtools-4.0.50",
       "mmount": "mtools-4.0.50",
       "mmove": "mtools-4.0.50",
-      "modinfo": "kmod-31",
-      "modprobe": "kmod-31",
+      "modinfo": "kmod-34.2",
+      "modprobe": "kmod-34.2",
       "more": "util-linux-2.42.4-bin",
       "mount": "util-linux-2.42.4-mount",
       "mount.ddi": "systemd-262.2",
@@ -589,13 +591,13 @@
       "mshowfat": "mtools-4.0.50",
       "mtools": "mtools-4.0.50",
       "mtoolstest": "mtools-4.0.50",
-      "mtrace": "glibc-2.44-79-bin",
+      "mtrace": "glibc-2.44-94-bin",
       "mtype": "mtools-4.0.50",
       "mv": "coreutils-full-9.12",
       "mxtar": "mtools-4.0.50",
       "mzip": "mtools-4.0.50",
       "namei": "util-linux-2.42.4-bin",
-      "nano": "nano-9.3",
+      "nano": "nano-9.4",
       "nc": "libressl-4.4.1-nc",
       "netshaper": "iproute2-7.3.0",
       "networkctl": "systemd-262.2",
@@ -610,19 +612,19 @@
       "nh": "nh-4.5.2",
       "nhlt-dmic-info": "alsa-utils-1.2.16",
       "nice": "coreutils-full-9.12",
-      "nix": "nix-2.35.6",
-      "nix-build": "nix-2.35.6",
-      "nix-channel": "nix-2.35.6",
-      "nix-collect-garbage": "nix-2.35.6",
-      "nix-copy-closure": "nix-2.35.6",
-      "nix-daemon": "nix-2.35.6",
-      "nix-env": "nix-2.35.6",
-      "nix-hash": "nix-2.35.6",
+      "nix": "nix-2.35.6+1",
+      "nix-build": "nix-2.35.6+1",
+      "nix-channel": "nix-2.35.6+1",
+      "nix-collect-garbage": "nix-2.35.6+1",
+      "nix-copy-closure": "nix-2.35.6+1",
+      "nix-daemon": "nix-2.35.6+1",
+      "nix-env": "nix-2.35.6+1",
+      "nix-hash": "nix-2.35.6+1",
       "nix-info": "nix-info",
-      "nix-instantiate": "nix-2.35.6",
-      "nix-prefetch-url": "nix-2.35.6",
-      "nix-shell": "nix-2.35.6",
-      "nix-store": "nix-2.35.6",
+      "nix-instantiate": "nix-2.35.6+1",
+      "nix-prefetch-url": "nix-2.35.6+1",
+      "nix-shell": "nix-2.35.6+1",
+      "nix-store": "nix-2.35.6+1",
       "nixos-build-vms": "nixos-build-vms",
       "nixos-enter": "nixos-enter",
       "nixos-firewall-tool": "nixos-firewall-tool-27.05",
@@ -645,7 +647,7 @@
       "nokfw": "bluez-5.87",
       "nologin": "shadow-4.20.4",
       "nproc": "coreutils-full-9.12",
-      "nscd": "glibc-2.44-79-bin",
+      "nscd": "glibc-2.44-94-bin",
       "nsenter": "util-linux-2.42.4-bin",
       "nstat": "iproute2-7.3.0",
       "numfmt": "coreutils-full-9.12",
@@ -666,10 +668,10 @@
       "od": "coreutils-full-9.12",
       "oobtest": "bluez-5.87",
       "oomctl": "systemd-262.2",
-      "opencode": "opencode-2.5.1",
+      "opencode": "opencode-2.6.7",
       "openvt": "kbd-2.9.0",
       "outpsfheader": "kbd-2.9.0",
-      "pam_timestamp_check": "linux-pam-1.7.3",
+      "pam_timestamp_check": "linux-pam-1.7.4",
       "pamixer": "pamixer-1.6",
       "parole": "parole-4.20.0",
       "partx": "util-linux-2.42.4-bin",
@@ -678,7 +680,7 @@
       "patch": "patch-2.8.1",
       "pathchk": "coreutils-full-9.12",
       "pavucontrol": "pavucontrol-6.2",
-      "pcprofiledump": "glibc-2.44-79-bin",
+      "pcprofiledump": "glibc-2.44-94-bin",
       "pdftexi2dvi": "texinfo-interactive-7.3",
       "perl": "perl-5.42.3",
       "perl5.42.3": "perl-5.42.3",
@@ -705,7 +707,7 @@
       "pkill": "procps-4.0.7",
       "pkttyagent": "polkit-128-bin",
       "pl2pm": "perl-5.42.3",
-      "pldd": "glibc-2.44-79-bin",
+      "pldd": "glibc-2.44-94-bin",
       "pmap": "procps-4.0.7",
       "pod2html": "perl-5.42.3",
       "pod2man": "perl-5.42.3",
@@ -716,11 +718,11 @@
       "portablectl": "systemd-262.2",
       "poweroff": "systemd-262.2",
       "powertop": "powertop-2.16.1",
-      "ppdc": "cups-2.4.20",
-      "ppdhtml": "cups-2.4.20",
-      "ppdi": "cups-2.4.20",
-      "ppdmerge": "cups-2.4.20",
-      "ppdpo": "cups-2.4.20",
+      "ppdc": "cups-2.4.21",
+      "ppdhtml": "cups-2.4.21",
+      "ppdi": "cups-2.4.21",
+      "ppdmerge": "cups-2.4.21",
+      "ppdpo": "cups-2.4.21",
       "pr": "coreutils-full-9.12",
       "printenv": "coreutils-full-9.12",
       "printf": "coreutils-full-9.12",
@@ -772,7 +774,7 @@
       "pwconv": "shadow-4.20.4",
       "pwd": "coreutils-full-9.12",
       "pwdx": "procps-4.0.7",
-      "pwhistory_helper": "linux-pam-1.7.3",
+      "pwhistory_helper": "linux-pam-1.7.4",
       "pwunconv": "shadow-4.20.4",
       "pzstd": "zstd-1.6.0-bin",
       "rctest": "bluez-5.87",
@@ -784,7 +786,7 @@
       "rename": "util-linux-2.42.4-bin",
       "renice": "util-linux-2.42.4-bin",
       "reset": "ncurses-6.6",
-      "resize": "xterm-412",
+      "resize": "xterm-414",
       "resize2fs": "e2fsprogs-1.47.4-bin",
       "resizecons": "kbd-2.9.0",
       "resizepart": "util-linux-2.42.4-bin",
@@ -796,8 +798,8 @@
       "ristretto": "ristretto-0.14.0",
       "rm": "coreutils-full-9.12",
       "rmdir": "coreutils-full-9.12",
-      "rmmod": "kmod-31",
-      "rnano": "nano-9.3",
+      "rmmod": "kmod-34.2",
+      "rnano": "nano-9.4",
       "rsync": "rsync-3.5.2",
       "rsync-ssl": "rsync-3.5.2",
       "rtacct": "iproute2-7.3.0",
@@ -857,9 +859,9 @@
       "shutdown": "systemd-262.2",
       "slabtop": "procps-4.0.7",
       "sleep": "coreutils-full-9.12",
-      "sln": "glibc-2.44-79-bin",
+      "sln": "glibc-2.44-94-bin",
       "sort": "coreutils-full-9.12",
-      "sotruss": "glibc-2.44-79-bin",
+      "sotruss": "glibc-2.44-94-bin",
       "spa-acp-tool": "pipewire-1.6.12",
       "spa-inspect": "pipewire-1.6.12",
       "spa-json-dump": "pipewire-1.6.12",
@@ -874,7 +876,7 @@
       "speech-dispatcher": "speech-dispatcher-0.12.1",
       "splain": "perl-5.42.3",
       "split": "coreutils-full-9.12",
-      "sprof": "glibc-2.44-79-bin",
+      "sprof": "glibc-2.44-94-bin",
       "ss": "iproute2-7.3.0",
       "ssh": "openssh-10.6p2",
       "ssh-add": "openssh-10.6p2",
@@ -883,7 +885,7 @@
       "ssh-keygen": "openssh-10.6p2",
       "ssh-keyscan": "openssh-10.6p2",
       "sshd": "openssh-10.6p2",
-      "startxfce4": "xfce4-session-4.20.4",
+      "startxfce4": "xfce4-session-4.20.5",
       "stat": "coreutils-full-9.12",
       "stdbuf": "coreutils-full-9.12",
       "storagectl": "systemd-262.2",
@@ -952,7 +954,7 @@
       "tar": "gnutar-1.35",
       "taskset": "util-linux-2.42.4-bin",
       "tc": "iproute2-7.3.0",
-      "teams-for-linux": "teams-for-linux-2.34.0",
+      "teams-for-linux": "teams-for-linux-2.35.1",
       "tee": "coreutils-full-9.12",
       "test": "coreutils-full-9.12",
       "test-runner": "bluez-5.87",
@@ -983,7 +985,7 @@
       "tsort": "coreutils-full-9.12",
       "tty": "coreutils-full-9.12",
       "tune2fs": "e2fsprogs-1.47.4-bin",
-      "tzselect": "glibc-2.44-79-bin",
+      "tzselect": "glibc-2.44-94-bin",
       "uclampset": "util-linux-2.42.4-bin",
       "udevadm": "systemd-262.2",
       "udisksctl": "udisks-2.11.2",
@@ -995,7 +997,7 @@
       "uncompress": "gzip-1.15",
       "unexpand": "coreutils-full-9.12",
       "uniq": "coreutils-full-9.12",
-      "unix_chkpwd": "linux-pam-1.7.3",
+      "unix_chkpwd": "linux-pam-1.7.4",
       "unlink": "coreutils-full-9.12",
       "unlzma": "xz-5.8.4-bin",
       "unshare": "util-linux-2.42.4-bin",
@@ -1015,7 +1017,7 @@
       "uuidd": "util-linux-2.42.4-bin",
       "uuidgen": "util-linux-2.42.4-bin",
       "uuidparse": "util-linux-2.42.4-bin",
-      "uxterm": "xterm-412",
+      "uxterm": "xterm-414",
       "uz": "mtools-4.0.50",
       "varlinkctl": "systemd-262.2",
       "vdir": "coreutils-full-9.12",
@@ -1050,11 +1052,11 @@
       "wall": "util-linux-2.42.4-bin",
       "watch": "procps-4.0.7",
       "wc": "coreutils-full-9.12",
-      "wcurl": "curl-8.23.0-bin",
+      "wcurl": "curl-8.24.0-bin",
       "wdctl": "util-linux-2.42.4-bin",
       "wg": "wireguard-tools-1.0.20260223",
       "wg-quick": "wireguard-tools-1.0.20260223",
-      "whatis": "man-db-2.13.1",
+      "whatis": "man-db-2.13.3",
       "whereis": "util-linux-2.42.4-bin",
       "which": "which-2.25",
       "who": "coreutils-full-9.12",
@@ -1083,7 +1085,7 @@
       "xdg-terminal": "xdg-utils-1.2.1",
       "xdg-user-dir": "xdg-user-dirs-0.20",
       "xdg-user-dirs-update": "xdg-user-dirs-0.20",
-      "xfce4-about": "libxfce4ui-4.20.2",
+      "xfce4-about": "libxfce4ui-4.20.3",
       "xfce4-accessibility-settings": "xfce4-settings-4.20.5",
       "xfce4-appearance-settings": "xfce4-settings-4.20.5",
       "xfce4-appfinder": "xfce4-appfinder-4.20.0",
@@ -1095,20 +1097,20 @@
       "xfce4-mime-settings": "xfce4-settings-4.20.5",
       "xfce4-mouse-settings": "xfce4-settings-4.20.5",
       "xfce4-notifyd-config": "xfce4-notifyd-0.9.7",
-      "xfce4-panel": "xfce4-panel-4.20.8",
+      "xfce4-panel": "xfce4-panel-4.20.9",
       "xfce4-pm-helper": "xfce4-power-manager-4.20.1",
-      "xfce4-popup-applicationsmenu": "xfce4-panel-4.20.8",
-      "xfce4-popup-directorymenu": "xfce4-panel-4.20.8",
-      "xfce4-popup-windowmenu": "xfce4-panel-4.20.8",
+      "xfce4-popup-applicationsmenu": "xfce4-panel-4.20.9",
+      "xfce4-popup-directorymenu": "xfce4-panel-4.20.9",
+      "xfce4-popup-windowmenu": "xfce4-panel-4.20.9",
       "xfce4-power-manager": "xfce4-power-manager-4.20.1",
       "xfce4-power-manager-settings": "xfce4-power-manager-4.20.1",
       "xfce4-screensaver": "xfce4-screensaver-4.20.2",
       "xfce4-screensaver-command": "xfce4-screensaver-4.20.2",
       "xfce4-screensaver-preferences": "xfce4-screensaver-4.20.2",
       "xfce4-screenshooter": "xfce4-screenshooter-1.11.4",
-      "xfce4-session": "xfce4-session-4.20.4",
-      "xfce4-session-logout": "xfce4-session-4.20.4",
-      "xfce4-session-settings": "xfce4-session-4.20.4",
+      "xfce4-session": "xfce4-session-4.20.5",
+      "xfce4-session-logout": "xfce4-session-4.20.5",
+      "xfce4-session-settings": "xfce4-session-4.20.5",
       "xfce4-settings-editor": "xfce4-settings-4.20.5",
       "xfce4-settings-manager": "xfce4-settings-4.20.5",
       "xfce4-taskmanager": "xfce4-taskmanager-1.6.0",
@@ -1117,7 +1119,7 @@
       "xfconf-query": "xfconf-4.20.0",
       "xfdesktop": "xfdesktop-4.20.3",
       "xfdesktop-settings": "xfdesktop-4.20.3",
-      "xflock4": "xfce4-session-4.20.4",
+      "xflock4": "xfce4-session-4.20.5",
       "xfpm-power-backlight-helper": "xfce4-power-manager-4.20.1",
       "xfrun4": "xfce4-appfinder-4.20.0",
       "xfsettingsd": "xfce4-settings-4.20.5",
@@ -1136,8 +1138,8 @@
       "xtables-legacy-multi": "iptables-1.8.13",
       "xtables-monitor": "iptables-1.8.13",
       "xtables-nft-multi": "iptables-1.8.13",
-      "xterm": "xterm-412",
-      "xtrace": "glibc-2.44-79-bin",
+      "xterm": "xterm-414",
+      "xtrace": "glibc-2.44-94-bin",
       "xz": "xz-5.8.4-bin",
       "xzcat": "xz-5.8.4-bin",
       "xzcmp": "xz-5.8.4-bin",
@@ -1152,12 +1154,12 @@
       "zcat": "gzip-1.15",
       "zcmp": "gzip-1.15",
       "zdiff": "gzip-1.15",
-      "zdump": "glibc-2.44-79-bin",
+      "zdump": "glibc-2.44-94-bin",
       "zegrep": "gzip-1.15",
       "zfgrep": "gzip-1.15",
       "zforce": "gzip-1.15",
       "zgrep": "gzip-1.15",
-      "zic": "glibc-2.44-79-bin",
+      "zic": "glibc-2.44-94-bin",
       "zipdetails": "perl-5.42.3",
       "zless": "gzip-1.15",
       "zmore": "gzip-1.15",
@@ -1171,18 +1173,17 @@
     },
     "user:khamui": {
       ",": "comma-with-db-2.4.2",
-      "accessdb": "man-db-2.13.1",
+      "accessdb": "man-db-2.13.3",
       "alacritty": "alacritty-0.17.0",
-      "apropos": "man-db-2.13.1",
+      "apropos": "man-db-2.13.3",
       "atuin": "atuin-18.28.0",
       "atuin-server": "atuin-18.28.0",
       "bat": "bat-0.27.0",
       "btop": "btop-1.4.8",
-      "catman": "man-db-2.13.1",
+      "catman": "man-db-2.13.3",
       "ccs": "ccs",
       "comma": "comma-with-db-2.4.2",
-      "corepack": "nodejs-slim-24.22.3-corepack",
-      "delta": "delta-0.23.0",
+      "delta": "delta-0.25.0",
       "direnv": "direnv-2.38.2",
       "exa": "eza-0.23.5",
       "eza": "eza-0.23.5",
@@ -1190,7 +1191,7 @@
       "fzf": "fzf-0.76.0",
       "fzf-share": "fzf-0.76.0",
       "fzf-tmux": "fzf-0.76.0",
-      "gh": "gh-2.107.0",
+      "gh": "gh-2.108.0",
       "gh-dash": "gh-dash-4.27.0",
       "git": "git-2.56.1",
       "git-credential-netrc": "git-2.56.1",
@@ -1203,17 +1204,17 @@
       "git-upload-pack": "git-2.56.1",
       "jq": "jq-1.8.2-bin",
       "lazygit": "lazygit-0.68.0",
-      "lexgrog": "man-db-2.13.1",
-      "man": "man-db-2.13.1",
-      "man-recode": "man-db-2.13.1",
-      "mandb": "man-db-2.13.1",
-      "manpath": "man-db-2.13.1",
+      "lexgrog": "man-db-2.13.3",
+      "man": "man-db-2.13.3",
+      "man-recode": "man-db-2.13.3",
+      "mandb": "man-db-2.13.3",
+      "manpath": "man-db-2.13.3",
       "nix-channel-index": "nix-index-0.1.12",
       "nix-index": "nix-index-0.1.12",
       "nix-locate": "nix-index-with-full-db-0.1.12",
-      "node": "nodejs-slim-24.22.3",
-      "npm": "nodejs-slim-24.22.3-npm",
-      "npx": "nodejs-slim-24.22.3-npm",
+      "node": "nodejs-slim-26.15.1",
+      "npm": "nodejs-slim-26.15.1-npm",
+      "npx": "nodejs-slim-26.15.1-npm",
       "nvf-print-config": "nvf-print-config",
       "nvf-print-config-path": "nvf-print-config-path",
       "nvim": "mnw-0.13.0",
@@ -1222,17 +1223,17 @@
       "rofi-sensible-terminal": "rofi-unwrapped-2.1.2",
       "rofi-theme-selector": "rofi-unwrapped-2.1.2",
       "scalar": "git-2.56.1",
-      "starship": "starship-1.28.0",
+      "starship": "starship-1.28.1",
       "thunderbird": "thunderbird-162.0",
       "tip": "tip",
       "tmux": "tmux-3.8",
       "update-mime-database": "shared-mime-info-2.5.1",
       "vi": "mnw-0.13.0",
       "vim": "mnw-0.13.0",
-      "whatis": "man-db-2.13.1",
+      "whatis": "man-db-2.13.3",
       "which": "which-2.25",
       "zoxide": "zoxide-0.11.0",
-      "zsh": "zsh-5.9.2"
+      "zsh": "zsh-5.9.3"
     }
   },
   "packages": {
@@ -1278,8 +1279,8 @@
       "1.1"
     ],
     "bind": [
-      "9.20.31-host",
-      "9.20.31-man"
+      "9.20.32-host",
+      "9.20.32-man"
     ],
     "blueman": [
       "2.4.6"
@@ -1298,7 +1299,7 @@
       ""
     ],
     "claude-code": [
-      "2.1.347"
+      "2.1.358"
     ],
     "colord": [
       "1.4.8",
@@ -1315,20 +1316,20 @@
       "2.15"
     ],
     "cups": [
-      "2.4.20",
-      "2.4.20-man"
+      "2.4.21",
+      "2.4.21-man"
     ],
     "cups-pk-helper": [
       "0.2.6"
     ],
     "curl": [
-      "8.23.0-bin",
-      "8.23.0-man"
+      "8.24.0-bin",
+      "8.24.0-man"
     ],
     "dbus": [
-      "1.16.4",
-      "1.16.4-doc",
-      "1.16.4-man"
+      "1.16.6",
+      "1.16.6-doc",
+      "1.16.6-man"
     ],
     "dbus-broker": [
       "37"
@@ -1338,7 +1339,7 @@
       "51.0-man"
     ],
     "delta": [
-      "0.23.0"
+      "0.25.0"
     ],
     "desktop-file-utils": [
       "0.28"
@@ -1375,7 +1376,7 @@
       "4.11.0-info"
     ],
     "firefox": [
-      "162.0.1"
+      "162.0.2"
     ],
     "flake-agent": [
       "0.1.0"
@@ -1402,15 +1403,15 @@
       "4.20.0"
     ],
     "gawk": [
-      "5.4.1",
-      "5.4.1-info",
-      "5.4.1-man"
+      "5.4.2",
+      "5.4.2-info",
+      "5.4.2-man"
     ],
     "getent-glibc": [
-      "2.44-79"
+      "2.44-94"
     ],
     "gh": [
-      "2.107.0"
+      "2.108.0"
     ],
     "gh-dash": [
       "4.27.0"
@@ -1426,10 +1427,10 @@
       "2.90.1-bin"
     ],
     "glibc": [
-      "2.44-79-bin"
+      "2.44-94-bin"
     ],
     "glibc-locales": [
-      "2.44-79"
+      "2.44-94"
     ],
     "gnome-keyring": [
       "50.0"
@@ -1450,7 +1451,7 @@
       "1.35-info"
     ],
     "google-chrome": [
-      "159.0.8154.107"
+      "159.0.8154.112"
     ],
     "gtk+3": [
       "3.24.52"
@@ -1495,12 +1496,15 @@
       "2.9.0",
       "2.9.0-man"
     ],
+    "kdenlive": [
+      "26.12.0"
+    ],
     "kexec-tools": [
       "2.0.32"
     ],
     "kmod": [
-      "31",
-      "31-man"
+      "34.2",
+      "34.2-man"
     ],
     "lazygit": [
       "0.68.0"
@@ -1519,23 +1523,23 @@
       "4.4.1-nc"
     ],
     "libxfce4ui": [
-      "4.20.2"
+      "4.20.3"
     ],
     "lightdm": [
       "1.33.1"
     ],
     "linux-pam": [
-      "1.7.3",
-      "1.7.3-doc",
-      "1.7.3-man"
+      "1.7.4",
+      "1.7.4-doc",
+      "1.7.4-man"
     ],
     "lvm2": [
       "2.03.41-bin",
       "2.03.41-man"
     ],
     "man-db": [
-      "2.13.1",
-      "2.13.1-doc"
+      "2.13.3",
+      "2.13.3-doc"
     ],
     "mkpasswd": [
       "5.6.6",
@@ -1553,10 +1557,10 @@
       "4.0.50-man"
     ],
     "nano": [
-      "9.3",
-      "9.3-doc",
-      "9.3-info",
-      "9.3-man"
+      "9.4",
+      "9.4-doc",
+      "9.4-info",
+      "9.4-man"
     ],
     "ncurses": [
       "6.6",
@@ -1578,9 +1582,9 @@
       "4.5.2"
     ],
     "nix": [
-      "2.35.6",
-      "2.35.6-doc",
-      "2.35.6-man"
+      "2.35.6+1",
+      "2.35.6+1-doc",
+      "2.35.6+1-man"
     ],
     "nix-bash-completions": [
       "0.6.8"
@@ -1631,7 +1635,7 @@
       ""
     ],
     "nodejs": [
-      "24.22.3"
+      "26.15.1"
     ],
     "nvf-with-helpers": [
       ""
@@ -1640,7 +1644,7 @@
       "0.4.6"
     ],
     "opencode": [
-      "2.5.1"
+      "2.6.7"
     ],
     "openresolv": [
       "3.17.4"
@@ -1722,7 +1726,7 @@
       "0.12.1"
     ],
     "starship": [
-      "1.28.0"
+      "1.28.1"
     ],
     "strace": [
       "7.3",
@@ -1741,7 +1745,7 @@
       "0.8.90"
     ],
     "teams-for-linux": [
-      "2.34.0"
+      "2.35.1"
     ],
     "texinfo-interactive": [
       "7.3"
@@ -1837,7 +1841,7 @@
       "0.9.7"
     ],
     "xfce4-panel": [
-      "4.20.8"
+      "4.20.9"
     ],
     "xfce4-power-manager": [
       "4.20.1"
@@ -1852,7 +1856,7 @@
       "1.11.4"
     ],
     "xfce4-session": [
-      "4.20.4"
+      "4.20.5"
     ],
     "xfce4-settings": [
       "4.20.5"
@@ -1903,7 +1907,7 @@
       "1.1.4"
     ],
     "xterm": [
-      "412"
+      "414"
     ],
     "xz": [
       "5.8.4-bin",
@@ -1914,11 +1918,12 @@
       "0.11.0"
     ],
     "zsh": [
-      "5.9.2",
-      "5.9.2-man"
+      "5.9.3",
+      "5.9.3-man"
     ],
     "zstd": [
       "1.6.0-bin",
+      "1.6.0-doc",
       "1.6.0-man"
     ]
   },

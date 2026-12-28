@@ -134,6 +134,8 @@
     powertop
     ryzen-monitor-ng # AMD CPU monitoring
     gimp
+    gst_all_1.gst-libav # AAC/H.264 decoding for Parole (GStreamer)
+    vlc
     opencode
     claude-code
     google-chrome

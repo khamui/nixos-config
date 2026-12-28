@@ -1,0 +1,6 @@
+version: 2
+
+# Generated probe output: package names keyed by tool (e.g. "passwd": "shadow-4.20.4")
+# match the generic-password rule. Not credentials.
+paths-ignore:
+  - '.flake-agent/snapshots/**'

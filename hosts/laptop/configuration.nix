@@ -16,7 +16,6 @@
       isNormalUser = true;
       description = "khamui";
       extraGroups = ["networkmanager" "wheel" "video" "audio"];
-      initialPassword = "changeme";
       packages = with pkgs; [
         thunderbird
       ];

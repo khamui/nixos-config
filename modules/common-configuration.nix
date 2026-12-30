@@ -34,6 +34,10 @@
   services.xserver.displayManager.lightdm.enable = true;
   services.xserver.desktopManager.xfce.enable = true;
 
+  # /run/user/<uid> can outlive a session, leaving a stale backend socket that
+  # gcr-ssh-agent cannot bind to; every ssh then asks for the key passphrase.
+  systemd.user.services.gcr-ssh-agent.serviceConfig.ExecStartPre = "${pkgs.coreutils}/bin/rm -f %t/gcr/.ssh";
+
   # Configure keymap in X11
   services.xserver.xkb = {
     layout = "us";
